@@ -1,0 +1,4357 @@
+{
+  "scenes": {
+    "town_old_railway_station": {
+      "name": "滨海小镇旧火车站",
+      "origin": "main",
+      "commands": [
+        {
+          "text": "第五章 · 站台上的重逢约定",
+          "type": "chapter_title"
+        },
+        {
+          "src": "backgrounds/told_old_railway_station_evening.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/sentimental_warm.mp3",
+          "type": "bgm",
+          "fadeIn": 1500
+        },
+        {
+          "text": "夏末傍晚的暖金落日斜斜铺在锈褐色的铁轨上，把冰冷的金属染成了融化的蜜色，一直延伸到天际线与淡蓝海平面的交界。",
+          "type": "narration",
+          "voice_style": "语气舒缓轻柔，带着淡淡的怅惘",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0003.wav"
+        },
+        {
+          "text": "热风卷着细沙和梧桐碎叶滚过坑洼的水泥站台，蹭得掉漆的绿长椅发出细碎的沙沙声，椅面上摆着半瓶冒着凉气的橘子汽水，瓶身凝着细密的水珠。",
+          "type": "narration",
+          "voice_style": "语速稍慢，细节处带轻微停顿",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0004.wav"
+        },
+        {
+          "text": "米黄色站房的墙面上贴着边卷发脆的纸质列车时刻表，数字被涂改了好多次，旁边立着的旧信号灯玻璃罩裂了一道缝，漏出昏黄的微光。",
+          "type": "narration",
+          "voice_style": "语调平缓，带着怀旧的质感",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0005.wav"
+        },
+        {
+          "text": "远处隐约传来火车鸣笛的嗡鸣，顺着风飘到站台上，混着海浪拍打礁石的细碎声响，像一段提前响起的告别序曲。",
+          "type": "narration",
+          "voice_style": "语气放轻，尾音带点缥缈感",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0006.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "林夏靠在检票口的锈铁栏杆上，指尖无意识摩挲着挂在脖子上的旧胶片机挂绳，他早来了二十分钟，鞋边沾了一层薄薄的细沙。",
+          "type": "narration",
+          "voice_style": "平稳的第三人称叙述，带点细微的情绪波动",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0008.wav"
+        },
+        {
+          "text": "他昨天翻了一晚上两人小时候的照片，指尖把相纸边缘都摸得发卷，却反复提醒自己，小镇送别的规矩是不许哭，要笑着送要走的人。",
+          "type": "narration",
+          "voice_style": "语气偏低，带点压抑的酸涩",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0009.wav"
+        },
+        {
+          "text": "（小声嘟囔）也不知道她赶不赶得上吃海盐冰棍，我刚才特意让老板多冰了一会儿。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "故作轻松的低声，尾音带点不易察觉的颤抖"
+        },
+        {
+          "src": "se/footstep_gravel.mp3",
+          "type": "se"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "normal"
+        },
+        {
+          "text": "苏伊诺拖着银色的小行李箱走过来，淡蓝扎染衬衫的衣角被风吹得扬起，脖子上的银桂花吊坠在落日下闪了一下。",
+          "type": "narration",
+          "voice_style": "语气软下来，带点温柔的质感",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0014.wav"
+        },
+        {
+          "text": "等很久啦？我刚才绕去槐树下看了一眼，那里的花都谢得差不多了。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "语调轻快，刻意压下眼尾的酸涩，装作若无其事的样子"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "没等多久，刚买的海盐冰棍，你爱吃的口味。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "刻意提了语调，装出很轻松的样子，重音落在“你爱吃的”四个字上"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "哇，谢啦，我还以为今天走之前吃不到了。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "带点雀跃的软音，尾音微微上扬"
+        },
+        {
+          "text": "苏伊诺咬了一口冰棍，指尖蹭到了一点冰碴，她忽然想起什么似的，低头翻起了帆布包的侧袋。",
+          "type": "narration",
+          "voice_style": "平稳叙述，带点微小的悬念感",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0022.wav"
+        },
+        {
+          "text": "对了，我有个东西要给你看。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "surprised",
+          "voice_style": "语气带点小小的得意，语速稍快"
+        },
+        {
+          "src": "se/metal_rattle.mp3",
+          "type": "se"
+        },
+        {
+          "text": "她摊开手心，掌心里躺着一颗天蓝色的玻璃弹珠，表面被磨得发亮，是小时候两个人一起埋在老槐树下的那罐里的其中一颗。",
+          "type": "narration",
+          "voice_style": "语气放软，带点怀旧的温柔",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0025.wav"
+        },
+        {
+          "text": "我昨天偷偷去槐树下挖出来的，拿了一颗带走，剩下的我又埋回去了，你有空可以去挖出来看看。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "normal",
+          "voice_style": "语气平缓，却带着很重的分量，每个字都咬得很轻"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "你居然还记得这个？我都以为那罐弹珠早就被泥土埋没了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "带着诧异的低声，尾音有点发颤"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "sad"
+        },
+        {
+          "text": "怎么会忘啊，那是我们攒了半年零花钱才买的。我把剩下的小玩意都打包进铁盒子里了，到了新家就放在书桌上，天天都能看见。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "sad",
+          "voice_style": "眼尾泛红，声音软得像浸了水，却强忍着没哭"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "serious"
+        },
+        {
+          "text": "说好了啊，我们一起考临城的那所大学，到时候你还得陪我去海边拍日落，陪我去吃巷口的桂花糕。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气郑重，每个字都咬得很清晰，带着不容置疑的坚定"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "好啊，一言为定。谁要是考不上，就得请对方吃一整个夏天的海盐冰棍，还要把海苔都刮掉。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "终于笑出了声，眼角还挂着一点没掉下来的泪光，语气轻快得像风"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch05_su_1.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "transition": "fadeIn"
+        },
+        {
+          "src": "se/train_whistle_loud.mp3",
+          "type": "se"
+        },
+        {
+          "text": "远处的火车鸣笛声越来越近，站台的广播开始播报检票通知，风忽然变大了，吹得苏伊诺的百褶裙裙摆晃了晃。",
+          "type": "narration",
+          "voice_style": "语气微微收紧，带点离别前的紧迫感",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0043.wav"
+        },
+        {
+          "text": "我要走啦，你别站太久，太阳落山了风凉。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "故作轻松的道别，尾音带着点不易察觉的哽咽"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "知道了，到了给我发消息，别忘了我们的约定。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "笑着挥手，声音有点哑，却没有哭"
+        },
+        {
+          "src": "se/train_departure.mp3",
+          "type": "se"
+        },
+        {
+          "text": "火车慢慢驶向海平面的方向，苏伊诺趴在车窗边用力挥手，落日把她的侧脸染成了暖金色，直到火车变成远处的一个小点，林夏举着的手还没放下来。",
+          "type": "narration",
+          "voice_style": "语气舒缓，带着淡淡的怅惘和温暖的希望",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0049.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch05_su_2.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy",
+          "transition": "fadeIn"
+        },
+        {
+          "text": "他低头看了看手里的玻璃弹珠，又摸了摸口袋里苏伊诺刚才塞给他的便签，上面写着四个字：大学等我。",
+          "type": "narration",
+          "voice_style": "语调放软，结尾带着向上的温度",
+          "voice": "assets/voice/town_old_railway_station/__narrator___0053.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch05_su_3.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "else": {
+            "type": "end",
+            "ending_id": "end_normal_su"
+          },
+          "then": {
+            "type": "end",
+            "ending_id": "end_true_su"
+          },
+          "type": "if",
+          "condition": "affection_su >= 3"
+        }
+      ],
+      "background": "assets/backgrounds/town_old_railway_station.jpg",
+      "description": "远景是延伸向远方的锈色铁轨，尽头是淡蓝海平面，旁侧立着旧信号灯；中景是米黄色单层站房，门口摆着掉漆绿长椅，墙上挂着手改的纸质列车时刻表；近景是长椅上的半瓶橘子汽水、地面散落的旧车票、锈得掉皮的检票口铁栏杆。焦点建筑为80年代修的单层火车站，墙面泛黄掉皮。记忆点物件：刻满游客留言的绿皮长椅、边角卷边数字多次涂改的列车时刻表、玻璃罩裂了缝的旧信号灯。傍晚侧逆光，暖金落日把铁轨染成浅金软光。主调色米黄+锈褐，点缀墨绿、橙红。夏末热风卷着细沙，梧桐叶飘落在铁轨上。站台是坑洼水泥地，墙面是刷米黄漆的石灰墙。车轮碰铁轨的声响是奔向未来的告别序章。"
+    },
+    "river_lantern_area__choice": {
+      "name": "river_lantern_area__choice",
+      "origin": "main",
+      "commands": [
+        {
+          "text": "第三章 · 夏日祭前夜的抉择",
+          "type": "chapter_title"
+        },
+        {
+          "src": "backgrounds/river_lantern_area__choice.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/soft_hesitant.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "七月的夏夜浸在湿软的风里，河岸边的栀子花开得正好，甜香混着不远处小吃摊的烤鱿鱼味飘过来，水面上飘着不少居民提前试放的河灯，暖黄的光晃得河面像撒了一层碎金。",
+          "type": "narration",
+          "voice_style": "舒缓轻柔，带点夏日傍晚的慵懒感",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0004.wav"
+        },
+        {
+          "text": "耳边是镇上小孩追跑打闹的笑闹声，烟花棒炸开的细碎脆响时不时从对岸飘过来，空气里全是夏日祭独有的热闹温度。",
+          "type": "narration",
+          "voice_style": "语气放松，带点细碎的烟火气",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0005.wav"
+        },
+        {
+          "text": "林夏站在梧桐树下，脚边堆着半袋刚买的手持烟花，帆布鞋的鞋边沾了点草屑，他攥着口袋里刚从镇口杂货铺买的两根海盐冰棍，指尖已经沾了点融化的糖水。",
+          "type": "narration",
+          "voice_style": "平缓叙述，语速稍慢",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0006.wav"
+        },
+        {
+          "text": "说好七点碰头的，伊诺怎么还没来？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "低声自语，带点淡淡的疑惑，语气软"
+        },
+        {
+          "text": "他抬手蹭了蹭额角的薄汗，撕开其中一根冰棍的包装纸，动作熟练得像是做过千百遍：用指腹把表层撒的所有烤海苔碎全部刮下来，塞进自己嘴里。",
+          "type": "narration",
+          "voice_style": "平缓，带点不经意的细节感",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0008.wav"
+        },
+        {
+          "text": "差点忘了，她从小就最讨厌吃海苔的咸味。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "带点无奈的软笑意，语气放松"
+        },
+        {
+          "src": "se/phone_vibrate_double.mp3",
+          "type": "se",
+          "volume": 70
+        },
+        {
+          "text": "口袋里的手机突然接连震了三下，震得他腿肚子发麻，他把咬了一半的冰棍叼在嘴里，腾出一只手掏出手机。",
+          "type": "narration",
+          "voice_style": "语速稍快，带出意外感",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0011.wav"
+        },
+        {
+          "text": "星璃？她怎么连发三条消息？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "带着诧异，语速比刚才快了半拍"
+        },
+        {
+          "text": "亮着的手机屏幕上，星璃的消息一串跳出来，字里行间都透着急哄哄的劲头：“林夏！我刚堵到施工队的工头了！他说明天早上六点就封钟楼，再也进不去了！”“我们最后一次找指针的机会了！你快过来钟楼这边！我等你！”“我还翻到我藏的民国时候钟楼竣工的老照片！你上次说想看的！”",
+          "type": "narration",
+          "voice_style": "语气稍快，读出消息里的急切感",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0013.wav"
+        },
+        {
+          "text": "林夏的心跳猛地漏了一拍，上周他还跟星璃开玩笑说，要是能亲眼看到钟楼刚建好的照片，这个暑假就算没白过。",
+          "type": "narration",
+          "voice_style": "放缓，带出心里的震动",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0014.wav"
+        },
+        {
+          "src": "se/phone_vibrate_single.mp3",
+          "type": "se",
+          "volume": 70
+        },
+        {
+          "text": "还有短信？是伊诺的？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "疑惑更深，语气沉了一点"
+        },
+        {
+          "text": "发件人是苏伊诺，只有短短两行字，却看得林夏指尖微微发凉：“我在河灯码头的老槐树下等你，有很重要的事要告诉你，你过来好不好？我等你到八点。”",
+          "type": "narration",
+          "voice_style": "语速放缓，语气放轻，带出沉甸甸的感觉",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0017.wav"
+        },
+        {
+          "text": "他下意识抬头望了望百米开外的河灯码头，暖黄的灯笼串从桥头一直挂到桥尾，不少情侣已经捧着河灯在岸边排队，风把系在灯笼上的红绸吹得猎猎作响，他几乎能想象出苏伊诺抱着膝盖坐在老槐树下的样子，发梢肯定还别着她今天早上特意戴的栀子花发夹。",
+          "type": "narration",
+          "voice_style": "平缓，带点恍惚的质感",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0018.wav"
+        },
+        {
+          "text": "他又转过头看向小镇西边，钟楼的深灰色尖顶在渐暗的暮色里格外清晰，风里似乎还能闻到星璃总揣在口袋里的薄荷糖味道，她肯定已经蹲在钟楼门口的青石板台阶上，晃着腿晃得台阶缝里的灰尘都飞起来了。",
+          "type": "narration",
+          "voice_style": "同样平缓，和上一段形成对比",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0019.wav"
+        },
+        {
+          "text": "怎么会……偏偏都赶在今天。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "低声呢喃，语气里满是纠结，尾音发沉"
+        },
+        {
+          "text": "他攥着手机的指节微微用力，指腹把屏幕都按得发花，指尖沾的冰棍融化的糖水顺着指缝滴到他的卡其色工装短裤上，晕开一小片半透明的湿痕，他却丝毫没有察觉。",
+          "type": "narration",
+          "voice_style": "语速慢，带出紧绷的氛围",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0021.wav"
+        },
+        {
+          "text": "口袋里剩下的那根刮干净海苔的海盐冰棍还在冒着细细的白汽，风裹着河岸边的栀子花香吹过来，把他额前的碎发吹得乱晃。一边是十多年的陪伴与藏在心底没说出口的在意，一边是这段时间意外撞进他生活的、像光一样的存在。",
+          "type": "narration",
+          "voice_style": "语调平稳，却带着沉甸甸的重量",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0022.wav"
+        },
+        {
+          "src": "se/clock_toll.mp3",
+          "type": "se",
+          "volume": 50
+        },
+        {
+          "text": "远处钟楼的钟敲了七下，沉闷的钟声顺着风飘过河面，震得水面上的河灯晃了晃，暖黄的光影碎成一片一片的星子。",
+          "type": "narration",
+          "voice_style": "悠远，放缓",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0024.wav"
+        },
+        {
+          "text": "……只能选一个吗。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "极轻的自语，语气里带着终于下定决心的沉"
+        },
+        {
+          "text": "林夏深吸了一口气，攥紧了手里的手机，终于抬起了脚。",
+          "type": "narration",
+          "voice_style": "平缓，留有余韵",
+          "voice": "assets/voice/river_lantern_area__choice/__narrator___0026.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch03_1.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "set": {
+                "route": "\"xing\"",
+                "affection_xing": "+2"
+              },
+              "jump": "old_clocktower_area__findpointer",
+              "text": "去钟楼找星璃"
+            },
+            {
+              "set": {
+                "route": "\"su\"",
+                "affection_su": "+2"
+              },
+              "jump": "river_lantern_area__su_date",
+              "text": "去河灯畔见苏伊诺"
+            }
+          ]
+        }
+      ],
+      "background": "assets/backgrounds/river_lantern_area__choice.jpg",
+      "description": ""
+    },
+    "river_lantern_area__su_date": {
+      "name": "river_lantern_area__su_date",
+      "origin": "main",
+      "commands": [
+        {
+          "text": "第四章 · 童年回忆的巡礼",
+          "type": "chapter_title"
+        },
+        {
+          "src": "backgrounds/river_lantern_area__su_date.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/soft_nostalgic.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "夏末的风裹着河水的水汽和岸边栀子的甜香拂过，青石板路还留着白天被太阳晒过的余温，岸两旁挂的红灯笼已经逐次亮了，暖黄的光落在水面上，晃出细碎的金鳞。",
+          "type": "narration",
+          "voice_style": "语气平缓柔和，带点怀旧的质感",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0003.wav"
+        },
+        {
+          "text": "不远处卖河灯的阿婆坐在竹凳上摇着蒲扇，竹篮里堆着叠好的彩纸河灯，风一吹粉的蓝的纸角轻轻晃，卖冰棍的推车铃铛叮铃哐当从远处飘来，混着小孩嬉笑的声音。",
+          "type": "narration",
+          "voice_style": "语气放松，带着市井的鲜活感",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0004.wav"
+        },
+        {
+          "text": "林夏靠在河边的石栏杆上已经等了二十分钟，指尖无意识转着胶片机的挂绳，时不时抬眼往路口的方向望，裤兜里揣着的两根冰棍已经浸得包装纸发潮。",
+          "type": "narration",
+          "voice_style": "稍低，贴近人物视角",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0005.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "（小声嘟囔）早知道就慢两分钟出门了，这冰棍等下化了她又要嫌甜得腻人。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "自言自语，尾音带点无奈的笑意"
+        },
+        {
+          "text": "路口的梧桐树下突然出现了浅蓝色的裙摆，苏伊诺扎着高马尾，发梢别了朵刚摘的栀子花，手里攥着个叠得整整齐齐的粉色河灯，脚步急匆匆地往这边跑。",
+          "type": "narration",
+          "voice_style": "语气稍亮，带点轻盈感",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0008.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "normal"
+        },
+        {
+          "text": "对不起对不起！我刚才在家找彩纸叠河灯耽误时间了，是不是等很久啦？",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "语气带着点喘，刻意装得轻快，尾音有点发飘"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "没，我也刚到，给你带了冰棍，镇口老铺的海盐苏打味，还撒了海苔碎，你最爱吃的。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气放松，带着点讨好的笑意"
+        },
+        {
+          "text": "林夏把揣了半天的冰棍递过去，包装纸上还凝着细小的水珠，他特意绕了十五分钟去镇口买的，就怕河边流动摊卖的不是苏伊诺从小吃惯的牌子。",
+          "type": "narration",
+          "voice_style": "带点不易察觉的温柔",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0015.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "你怎么知道我今天想吃这个！我早上还跟我妈念叨来着！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "surprised",
+          "voice_style": "眼睛亮晶晶的，语气满是惊喜，咬冰棍的时候冰得皱了皱鼻子"
+        },
+        {
+          "text": "苏伊诺咬了一大口冰棍，咸甜的冰碴子在嘴里化开，她晃了晃手里的粉色河灯，抬眼看向林夏。",
+          "type": "narration",
+          "voice_style": "平缓叙述",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0019.wav"
+        },
+        {
+          "text": "你准备写什么愿望啊？我去年写的是考进年级前二十，结果真的实现了，挺灵的。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "normal",
+          "voice_style": "语气轻快，咬着冰棍说话有点含糊"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "我啊……我每年都写一样的，没什么特别的。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "语气有点不自然，挠了挠后脑勺，耳朵尖悄悄红了"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "surprised"
+        },
+        {
+          "text": "一样的？什么愿望啊写这么多年都不换？我猜猜……是不是想当摄影师拿大奖啊？",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "surprised",
+          "voice_style": "语气带着好奇，晃着脚歪头看他"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "不是啦，就是……希望小镇永远不要变，身边的人也永远不要走。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "语气认真，眼神落在水面上飘着的河灯上，声音不大"
+        },
+        {
+          "text": "这是他藏了很多年的小秘密，小时候第一次跟着苏伊诺来放河灯，他攥着笔想了半天，就写了这行字，当时苏伊诺还凑过来看，笑话他的愿望太老气。",
+          "type": "narration",
+          "voice_style": "带点细碎的怀旧感",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0030.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "surprised"
+        },
+        {
+          "text": "你居然真的写了这么多年啊？我还以为你小时候是随便写着玩的呢。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "surprised",
+          "voice_style": "语气带着点错愕，指尖捏着冰棍的包装纸，用力得指节都发白了"
+        },
+        {
+          "text": "话音刚落，苏伊诺咬冰棍的动作突然停了，手里的冰棍差点滑落到地上，她垂着眼，长长的睫毛颤了颤，没说话。",
+          "type": "narration",
+          "voice_style": "语气慢慢沉下来",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0034.wav"
+        },
+        {
+          "text": "林夏……我有件事要跟你说。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "sad",
+          "voice_style": "声音突然哑了，尾音带着点哭腔"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "怎么了？是不是冰棍太冰胃疼了？我去给你买杯热的？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "语气瞬间紧张起来，往前凑了半步"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "sad"
+        },
+        {
+          "text": "我爸妈离婚了……我下个月底就要跟着我妈搬去外地了，以后可能……再也不会回这个小镇了。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "crying",
+          "voice_style": "眼泪吧嗒往下掉，声音抖得不成样子，话没说完就捂着脸哭出了声"
+        },
+        {
+          "src": "assets/cg/ch04_su_1.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "text": "风突然大了点，吹得岸边的灯笼晃得厉害，苏伊诺攥在手里的粉色河灯被风吹得差点飞出去，她哭的肩膀一抽一抽的，连手里的冰棍化了滴在手上都没察觉。",
+          "type": "narration",
+          "voice_style": "语气放轻，带着点难过的质感",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0043.wav"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "shocked"
+        },
+        {
+          "text": "……怎么突然这么大的事，你之前怎么一点都没告诉我？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "shocked",
+          "voice_style": "脑子懵了一瞬，声音都有点发紧"
+        },
+        {
+          "text": "林夏看着苏伊诺哭的通红的眼睛，心里像被什么东西揪了一下，之前所有的犹豫和迷茫都瞬间散了，他上前一步，轻轻拍了拍苏伊诺的背。",
+          "type": "narration",
+          "voice_style": "语气慢慢回暖，带着坚定感",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0047.wav"
+        },
+        {
+          "text": "没关系，还有一个多月对吧？我陪你把所有想去的地方都走一遍，桂花糕店，钟楼秘密基地，还有我们小时候埋弹珠的老槐树底下，都去一遍好不好？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气放得很软，带着笃定的力量"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "sad"
+        },
+        {
+          "text": "（抽噎）真……真的吗？你摄影社的任务怎么办啊？",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "crying",
+          "voice_style": "抬起哭花了的脸看他，眼睛肿得像核桃，还带着点不敢置信"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "任务哪有你重要啊。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "忍不住笑了笑，抬手帮她擦掉脸上的眼泪，动作自然得像做过千百遍"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "（抽噎着笑）说话算话啊，不许骗我，等我以后回来，你要把所有新出的小吃都带我吃一遍。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "脸上还挂着眼泪，嘴角却翘起来，鼻音很重"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "当然算话，我每天都拍小镇的照片，等你回来的时候，给你看这棵桂花树开了多少次，老铺的冰棍有没有涨价，好不好？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气认真，眼睛亮得像落了星星"
+        },
+        {
+          "text": "苏伊诺用力点了点头，风把她的马尾吹得晃了晃，发梢的栀子花掉了一瓣，落在林夏的牛仔外套上，带着淡淡的香。水面上的河灯越飘越远，暖黄的光点慢慢融进了暮色里，风里还留着栀子花和海盐冰棍的甜香，夏天好像还很长，又好像马上就要结束了。",
+          "type": "narration",
+          "voice_style": "语气平缓，带着点怅惘又温暖的余韵",
+          "voice": "assets/voice/river_lantern_area__su_date/__narrator___0061.wav"
+        },
+        {
+          "type": "jump",
+          "target": "alley_osmanthus_cake_shop__su_date"
+        }
+      ],
+      "background": "assets/backgrounds/river_lantern_area__su_date.jpg",
+      "description": ""
+    },
+    "old_clocktower_area__seekhelp": {
+      "name": "old_clocktower_area__seekhelp",
+      "origin": "main",
+      "commands": [
+        {
+          "type": "jump",
+          "target": "river_lantern_area__choice"
+        },
+        {
+          "src": "backgrounds/old_clocktower_area__seekhelp.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/soft_nostalgic.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "夏末的风裹着老墙面剥落的石灰味吹过来，混着不远处巷口残留的桂香，扫过林夏露在短裤外的小腿，带起一阵微凉的痒。",
+          "type": "narration",
+          "voice_style": "轻柔舒缓，带点夏日午后的慵懒感",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0003.wav"
+        },
+        {
+          "text": "旧钟楼的砖红色墙面在午后的阳光下泛着暖调的哑光，墙根处爬了半墙的绿色虎耳草，开着星星点点的白色小花。",
+          "type": "narration",
+          "voice_style": "舒缓平稳，带着老物件特有的沉淀感",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0004.wav"
+        },
+        {
+          "text": "林夏指尖蹭过挂在脖子上的旧胶片机机身，金属外壳被晒得微微发烫，他本来是想着趁今天光线好，再来拍几组钟楼的特写，再过几天施工队进来，就拍不到完整的样子了。",
+          "type": "narration",
+          "voice_style": "带点淡淡的怅然，语速稍慢",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0005.wav"
+        },
+        {
+          "text": "他刚走到钟楼侧面的小台阶旁，就听见身后传来一阵轻快的脚步声，频率快得像是踩着风跑过来的。",
+          "type": "narration",
+          "voice_style": "带点细微的好奇感，尾音稍扬",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0006.wav"
+        },
+        {
+          "text": "林夏回头的瞬间，就看见穿着白色连衣裙的少女拎着裙摆朝他跑过来，发梢上别着的浅蓝色星型发夹在阳光下闪了闪，正是他前几天在钟楼采风时偶遇的星璃。",
+          "type": "narration",
+          "voice_style": "带点了然的讶异感",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0007.wav"
+        },
+        {
+          "text": "她跑得上气不接下气，脸颊泛着明显的红晕，裙摆的下摆沾了几片虎耳草的白色花瓣，看起来是跑了不少路，看见林夏的瞬间眼睛亮了好几个度，像是终于找到了要找的人。",
+          "type": "narration",
+          "voice_style": "带点细微的心疼感",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0008.wav"
+        },
+        {
+          "text": "林夏忽然想起上周第一次碰到星璃的时候，她也是蹲在这面墙的墙根下，指尖沾了满手的泥，抬头看见他的时候眼睛也是这么亮，说她在找很重要的东西。",
+          "type": "narration",
+          "voice_style": "带点回忆的柔和感"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "星璃？你怎么在这儿？上次你说找东西，找到了吗？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "带点意外的温和，语速比平时稍快一点"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "anxious"
+        },
+        {
+          "text": "林夏！我找了你好久，你能不能帮我个忙？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "anxious",
+          "voice_style": "语速很快，带着明显的急切，尾音有点发颤"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "你别急，慢慢说，只要我能帮得上的都可以。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "温和安抚，语速放缓，给人踏实的感觉"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "serious"
+        },
+        {
+          "text": "我要找的是旧钟楼遗失的那根分针，之前我一直以为还有时间慢慢找，可我今天听见施工队的人说，夏日祭结束之后第二天，钟楼就要被封起来准备拆除了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "serious",
+          "voice_style": "语气带着压抑的慌张，说到拆除两个字的时候声音微微放轻，像是怕吓到什么东西"
+        },
+        {
+          "text": "星璃说着从口袋里掏出一张叠得皱巴巴的黑白照片，边角都磨得起毛了，她小心翼翼地把照片展开，递到林夏面前。",
+          "type": "narration",
+          "voice_style": "轻柔，带点珍视的感觉"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "怎么会这么快？之前不是说还有半个月吗？夏日祭不就是后天？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "惊讶的语气，音量不自觉提高了一点，满是不可置信"
+        },
+        {
+          "text": "这是老钟楼刚建成时候的照片？我爷爷家里好像也有一张，我小时候还见过，那时候指针还都是铜镀的，亮得晃眼。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "带着回忆的温和，语速稍慢"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "sad"
+        },
+        {
+          "text": "计划提前了，要是夏日祭之前找不到那根指针，我就再也找不到了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "sad",
+          "voice_style": "声音压得很低，带着明显的失落，尾音几乎要被风刮走"
+        },
+        {
+          "text": "对！就是那根铜的分针！我找了快半个月了，之前有人说见过有小孩爬到钟楼里玩，把指针拆下来拿去卖废铜，但是废品站的人说没收过类似的东西。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "带点焦急的认真，说到卖废铜的时候语气顿了顿，有点委屈"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "serious"
+        },
+        {
+          "text": "我帮你。你之前都找过哪些地方？我们从没找过的地方开始搜，两天时间足够了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气笃定，没有丝毫犹豫，带着让人安心的力量"
+        },
+        {
+          "text": "附近的废品站我熟，我放学经常路过，我们找完钟楼可以去那边问问，老板人很好，说不定有印象。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "语气平稳，带着切实的考量"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "真的吗？太谢谢你了林夏！我之前找过钟楼的一层和外围的草丛，二层的阁楼和钟楼背面的缝隙还没去过！",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "瞬间亮起来的语气，带着雀跃的笑意，语速都轻快了不少"
+        },
+        {
+          "text": "我之前不敢去废品站问，怕老板觉得我是小孩子瞎闹。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "embarrassed",
+          "voice_style": "带点不好意思的软乎乎的语气，尾音微微发窘"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "text": "风又吹过钟楼的尖顶，带起挂在钟楼上的旧铜铃叮铃响了一声，星璃脸上的笑容像是盛夏最亮的阳光，扫走了刚才所有的低落。",
+          "type": "narration",
+          "voice_style": "轻快明亮，带点释然的暖意",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0039.wav"
+        },
+        {
+          "src": "assets/cg/ch02_3.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "text": "林夏摸了摸脖子上的胶片机，忽然觉得之前压在心里的那点迷茫好像轻了不少，不管是对未来的犹豫，还是刚才和苏伊诺分开时压在心底的疑问，好像都在此刻有了暂时的落点。",
+          "type": "narration",
+          "voice_style": "轻柔舒缓，带点淡淡的释然",
+          "voice": "assets/voice/old_clocktower_area__seekhelp/__narrator___0041.wav"
+        }
+      ],
+      "background": "assets/backgrounds/old_clocktower_area__seekhelp.jpg",
+      "description": ""
+    },
+    "river_lantern_area__xing_date": {
+      "name": "river_lantern_area__xing_date",
+      "origin": "main",
+      "commands": [
+        {
+          "src": "backgrounds/river_lantern_area__xing_date.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/nostalgic_warm.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "夏末的暮色铺在河面上，把流动的水波染成揉碎的橘红，岸边的芦苇荡被风吹得沙沙晃，混着不远处小摊上飘来的浆糊和竹篾的清香气。",
+          "type": "narration",
+          "voice_style": "温柔舒缓，语速稍慢",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0002.wav"
+        },
+        {
+          "text": "卖河灯的阿婆搬着木凳坐在摊边摇蒲扇，路过的小孩子举着刚扎好的兔子灯跑过，银铃似的笑声撞得挂在摊边的铜铃叮当作响。",
+          "type": "narration",
+          "voice_style": "轻快柔和，带点细碎的笑意",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0003.wav"
+        },
+        {
+          "text": "林夏指尖摩挲着胶片机的挂绳，背包侧袋里还塞着下午刚买的未拆封的胶卷，重量压在胯骨边，带着沉甸甸的踏实感。",
+          "type": "narration",
+          "voice_style": "低沉平静，带点细微的怅然",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0004.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "你之前说从来没放过河灯？喏，那边的莲花灯看着挺结实，要不要挑一个？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "带笑意的，语气放得很轻，像怕惊到傍晚的风"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "哇这个粉的莲花灯好漂亮！还有那个兔子形状的，耳朵上还粘了金粉哎！",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "雀跃的，语速偏快，带着孩童似的惊喜感"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "那都买了？反正河宽，飘得开。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "无奈又宠溺的语气，笑意明显"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "surprised"
+        },
+        {
+          "text": "真的可以吗？我还以为你要说我浪费钱！",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "surprised",
+          "voice_style": "睁大眼睛的惊喜感，尾音上扬"
+        },
+        {
+          "text": "星璃踮着脚扑过去抱了林夏的胳膊一下，又很快松开，蹦蹦跳跳地跑到阿婆的摊子前付钱，发梢上别着的小雏菊发夹晃来晃去。",
+          "type": "narration",
+          "voice_style": "轻快的，带点促狭的笑意",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0016.wav"
+        },
+        {
+          "text": "知道啦！阿婆说送我们两根蜡烛，点上亮得很，愿望更容易实现哦。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "举着蜡烛晃了晃，语气亮晶晶的"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "小心点，台阶滑，别摔着。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "无奈又温柔的，语气放得很轻"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "normal"
+        },
+        {
+          "text": "两个人蹲在河边的石阶上，林夏帮着星璃把蜡烛点上，暖黄的光落在星璃的侧脸，把她脸上的小绒毛都照得清清楚楚。",
+          "type": "narration",
+          "voice_style": "温柔舒缓，带着淡淡的怅然",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0023.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "thinking"
+        },
+        {
+          "text": "你打算许什么愿望？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "好奇的，语气放得很轻，怕惊到燃着的烛火似的"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "normal"
+        },
+        {
+          "text": "我啊？我的愿望很简单呀，就是希望这些天的记忆，能一直被好好保存着。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "normal",
+          "voice_style": "语气平静，却带着很重的认真，语速放慢"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "sad"
+        },
+        {
+          "text": "……我会的，我把这些照片都洗出来，放在相册最前面，每次翻都能看到。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "sad",
+          "voice_style": "声音有点发闷，尾音带着细微的颤抖"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "嗯！我知道的。对了，你快给我拍张照好不好？就现在，拿着河灯的样子。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "很快把低落的情绪压下去，笑着晃了晃手里的莲花灯"
+        },
+        {
+          "text": "林夏举起胶片机，透过取景框看向站在暖黄灯光里的星璃，她背后是飘满河灯的河面，像缀了一河的星星。",
+          "type": "narration",
+          "voice_style": "温柔的，带着淡淡的酸涩",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0036.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch04_xing_3.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "src": "se/camera_shutter.mp3",
+          "type": "se"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "拍好了，等洗出来第一个给你看。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "带着笑意，语气坚定"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "好呀！那我们放河灯吧？阿婆说要顺着水流放，不能推哦。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "雀跃的，蹲下来把河灯轻轻放在水面上"
+        },
+        {
+          "src": "se/water_splash_light.mp3",
+          "type": "se"
+        },
+        {
+          "text": "两盏河灯顺着水流慢慢飘远，暖黄的光一点一点融进暮色里，和天边刚亮起来的星星连在了一起。",
+          "type": "narration",
+          "voice_style": "舒缓悠远，带着淡淡的怅然",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0047.wav"
+        },
+        {
+          "text": "会的呀，只要有人记得，河灯就会一直漂着的。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "normal",
+          "voice_style": "温柔的，带着笑意，风把她的声音吹得有点飘"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "……我会记得的。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "声音很轻，却像在许下什么郑重的承诺"
+        },
+        {
+          "text": "风把星璃的发梢吹到林夏的脸颊边，带着淡淡的栀子花香气，夏末的蝉鸣在远处慢慢弱了下去，只余下水流拍打岸边的轻响。",
+          "type": "narration",
+          "voice_style": "温柔舒缓，余味悠长",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0052.wav"
+        },
+        {
+          "text": "林夏攥着手里的胶片机，指节微微泛白，他知道这是他这辈子，都会牢牢记住的一个夜晚。",
+          "type": "narration",
+          "voice_style": "低沉平静，带着细微的哽咽感",
+          "voice": "assets/voice/river_lantern_area__xing_date/__narrator___0053.wav"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "set": {
+                "affection_xing": "+1"
+              },
+              "jump": "old_clocktower_area__demolition",
+              "text": "说出摄影的梦想"
+            },
+            {
+              "jump": "old_clocktower_area__demolition",
+              "text": "不好意思说出口"
+            }
+          ]
+        }
+      ],
+      "background": "assets/backgrounds/river_lantern_area__xing_date.jpg",
+      "description": ""
+    },
+    "old_clocktower_area__childhood": {
+      "name": "old_clocktower_area__childhood",
+      "origin": "main",
+      "commands": [
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "backgrounds/old_clocktower_area__childhood.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/nostalgic_warm.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "穿过半人高的狗尾草坡，爬满凌霄花的旧钟楼灰墙便撞入视野，墙皮剥落的地方露出红砖的底色，比记忆里多了几分斑驳的质感。",
+          "type": "narration",
+          "voice_style": "平缓轻柔，带怀旧的松弛感",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0003.wav"
+        },
+        {
+          "text": "楼顶的铜钟早已停摆，钟沿挂着的旧铜铃被风撞得叮铃作响，声音和十几年前二人第一次偷跑过来时听到的一模一样。",
+          "type": "narration",
+          "voice_style": "同前，尾音带点细微的怅惘",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0004.wav"
+        },
+        {
+          "text": "墙根的老槐树长得比小时候粗了一圈，浓绿的树冠铺得像一把撑开的伞，细碎的白花落在青石板缝里，踩上去软得像踩了云。",
+          "type": "narration",
+          "voice_style": "温暖柔和，语速稍慢",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0005.wav"
+        },
+        {
+          "text": "林夏站在坡顶停下脚步，指尖无意识摩挲着胶片机的挂绳，恍惚间好像看见十几年前扎着羊角辫的小丫头拽着自己的手腕往坡下冲，风灌满了两个人的校服袖口。",
+          "type": "narration",
+          "voice_style": "带点恍惚的怀念感",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0006.wav"
+        },
+        {
+          "text": "他晃了晃神，才看见苏伊诺已经蹦蹦跳跳跑到了矮墙边上，正蹲在草堆里扒着什么，马尾甩得一颠一颠的。",
+          "type": "narration",
+          "voice_style": "恢复平缓，带点笑意",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0007.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "慢点儿跑，墙根青苔滑，小心摔着。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "无奈又纵容的语气，尾音带笑"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "excited"
+        },
+        {
+          "text": "林夏你快过来！你看这个洞！它居然还在！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "excited",
+          "voice_style": "惊喜的大喊，音调拔高"
+        },
+        {
+          "text": "苏伊诺扒开挡在洞口的狗尾草，露出一个仅容两人钻过的小洞，洞口边缘还刻着两个歪歪扭扭的名字，是小学四年级的他俩偷偷用石头划的。",
+          "type": "narration",
+          "voice_style": "带点忍俊不禁的柔和",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0012.wav"
+        },
+        {
+          "text": "真的，我之前还以为旧城改造施工队早就把这墙补上了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "带着惊讶的笑意，语气放松"
+        },
+        {
+          "text": "我记得我们当时把玻璃弹珠埋在这棵树根下面对吧？还放了一张我考了满分的数学卷子当“宝藏证明”来着。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "蹦蹦跳跳的语气，满是雀跃"
+        },
+        {
+          "text": "林夏也蹲下来帮忙，指尖碰到松软的泥土，夏天的阳光透过树叶的缝隙落下来，在苏伊诺的发顶晃出细碎的光斑。",
+          "type": "narration",
+          "voice_style": "温暖轻柔",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0015.wav"
+        },
+        {
+          "text": "找到了！你看这个铁皮盒子，还是当年我们攒了三个月的零花钱买的奥特曼铁盒！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "surprised",
+          "voice_style": "惊喜到声音发颤，带着哭腔的笑意"
+        },
+        {
+          "text": "铁皮盒子已经锈得变了形，里面的十二颗玻璃弹珠却还完好无损，阳光下泛着彩虹色的光，旁边的数学卷子已经黄得发脆，分数栏的红色100分还清晰得很。",
+          "type": "narration",
+          "voice_style": "平缓，带点哽咽的软意",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0017.wav"
+        },
+        {
+          "text": "铁盒最底下还压着一张皱巴巴的作业纸，上面用蜡笔写着“苏伊诺和林夏要当一辈子的好朋友”，旁边画着两个牵着手的火柴人，耳朵上还画了奇怪的三角形耳钉。",
+          "type": "narration",
+          "voice_style": "带点忍俊不禁的软意",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0018.wav"
+        },
+        {
+          "text": "啊？我怎么还写过这么傻的话！你不许笑！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "embarrassed",
+          "voice_style": "又羞又急，脸颊通红"
+        },
+        {
+          "text": "我没笑，我记得，当时你为了画这个耳钉，还偷拿了你妈的口红涂颜色，最后把嘴唇都涂得通红，被阿姨追了三条街。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "憋笑的语气，尾音上扬"
+        },
+        {
+          "text": "林夏下意识摸出挂在脖子上的胶片机，镜头对准苏伊诺捧着铁盒笑的脸，指尖搭在快门上，却突然顿住了。",
+          "type": "narration",
+          "voice_style": "细微的停顿，带出犹豫感",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0021.wav"
+        },
+        {
+          "text": "......我能不能拍张照？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "有点不好意思，声音放得很轻"
+        },
+        {
+          "text": "好啊！你要拍我和弹珠吗？等我摆个好看的姿势！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "爽快答应，语气甜得发腻"
+        },
+        {
+          "text": "快门声落下的瞬间，林夏赶忙把相机收了回来，耳尖偷偷泛红，他还没敢告诉苏伊诺，他相册里百分之八十的照片，拍的都是她的侧影，每次整理时都要犹豫好久要不要给她看。",
+          "type": "narration",
+          "voice_style": "带点打趣的柔和，说出林夏的内心活动",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0024.wav"
+        },
+        {
+          "text": "这个蓝色的给你，以前你就说最喜欢这个像天空的颜色。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "serious",
+          "voice_style": "语气突然放软，没有了刚才的雀跃"
+        },
+        {
+          "text": "嗯，我记得，当时我们为了抢这个弹珠，还在坡上滚了一身草屑，回家被你妈骂了半小时。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "带点回忆的笑意"
+        },
+        {
+          "text": "林夏，我夏末就要走了，以后可能......再也回不来这个地方了。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "sad",
+          "voice_style": "声音发闷，带着点哭腔，尾音发颤"
+        },
+        {
+          "text": "我知道，你之前哭着跟我说的时候，我就想好了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气很稳，带着笃定的力量"
+        },
+        {
+          "text": "你想好什么了？",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "surprised",
+          "voice_style": "带着哭腔的惊讶，音调微扬"
+        },
+        {
+          "text": "等你到了新的地方，我每个月都给你寄照片，寄小镇的桂花糕，寄钟楼的照片，还有......我拍的你的照片。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "一字一句说得很认真，耳尖泛红"
+        },
+        {
+          "text": "还有，我喜欢你，从小时候你拉着我往钟楼跑的时候就喜欢了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "声音越来越小，到最后几乎听不清，满是羞涩"
+        },
+        {
+          "text": "笨蛋！我也喜欢你啊！喜欢了好多好多年了！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "带着哭腔的大喊，喜极而泣的语气"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch04_su_3.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "text": "风把铜铃的声音吹得很远，老槐树的花瓣落在两个人的发顶，铁皮盒子里的玻璃弹珠在阳光下泛着温柔的光，夏末的风里满是甜得发腻的花香和少年心事的味道。",
+          "type": "narration",
+          "voice_style": "温暖柔软，带点释然的甜意",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0036.wav"
+        },
+        {
+          "text": "林夏抬手回抱住怀里的人，指尖攥着那颗蓝色的弹珠，突然觉得之前所有对摄影意义的怀疑、对未来的迷茫，在这一刻都有了清晰的答案。",
+          "type": "narration",
+          "voice_style": "平缓坚定，充满希望",
+          "voice": "assets/voice/old_clocktower_area__childhood/__narrator___0037.wav"
+        },
+        {
+          "type": "choice",
+          "options": [
+            {
+              "set": {
+                "affection_su": "+1"
+              },
+              "jump": "town_old_railway_station",
+              "text": "拿出偷偷拍的相册"
+            },
+            {
+              "jump": "town_old_railway_station",
+              "text": "暂时先藏着不说"
+            }
+          ]
+        }
+      ],
+      "background": "assets/backgrounds/old_clocktower_area__childhood.jpg",
+      "description": ""
+    },
+    "old_clocktower_area__encounter": {
+      "name": "old_clocktower_area__encounter",
+      "origin": "main",
+      "commands": [
+        {
+          "type": "jump",
+          "target": "town_entrance_grocery__firstmeet"
+        },
+        {
+          "src": "backgrounds/old_clocktower_area__encounter.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/nostalgic_summer.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "入伏的南方滨海小镇被滚烫的热风裹着，蝉鸣声从老槐树的枝叶缝隙里漏出来，砸在旧钟楼爬满青苔的砖墙上，发出细碎的回响。",
+          "type": "narration",
+          "voice_style": "舒缓轻柔，像回忆的旁白",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0003.wav"
+        },
+        {
+          "text": "钟楼的尖顶已经掉了半块红漆，铜制钟面蒙着厚厚的灰，指针早就停在了三点十七分的位置，门口贴着的拆除通知边角被风吹得卷了边，下面歪歪扭扭写满了镇上孩子舍不得拆楼的涂鸦。",
+          "type": "narration",
+          "voice_style": "语气带着淡淡的怅然，语速稍慢",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0004.wav"
+        },
+        {
+          "text": "林夏背着洗旧的帆布包站在钟楼门口，指尖蹭过挂在脖子上的旧胶片机外壳，机身被晒得发烫。",
+          "type": "narration",
+          "voice_style": "平缓叙述，气声稍多",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0005.wav"
+        },
+        {
+          "text": "今年摄影社的暑假作业是拍一张「小镇即将消失的风景」，获奖作品会贴在学校公告栏展示一整年，他犹豫了三天，最后还是决定来拍这座陪伴了全镇人百年的老建筑。",
+          "type": "narration",
+          "voice_style": "平缓叙述，带点不易察觉的犹豫感",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0006.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "说是下周就要动工拆了，再不来拍就没机会了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "低声自言自语，语气带点怅然"
+        },
+        {
+          "text": "他抬起相机对准钟楼的尖顶，左手食指下意识蹭了蹭镜头盖——哪怕他出门前刚用麂皮布把镜头擦得一尘不染，这个从小养成的习惯也从来没改过。",
+          "type": "narration",
+          "voice_style": "带着点笑意的轻缓叙述",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0009.wav"
+        },
+        {
+          "src": "se/camera_shutter.mp3",
+          "type": "se"
+        },
+        {
+          "text": "这张光影应该不错。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气带着点不易察觉的愉悦，尾音轻扬"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch01_1.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "他刚低头要调胶片机的参数，就听到钟楼背面的矮墙方向传来细碎的脚步声，还有布料蹭过杂草的窸窣声。",
+          "type": "narration",
+          "voice_style": "语气微微绷紧，带点悬念感",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0015.wav"
+        },
+        {
+          "text": "谁？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "略带诧异，音量稍稍提高"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "normal"
+        },
+        {
+          "text": "请问...你有没有见过钟楼的指针？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "confused",
+          "voice_style": "声音软乎乎的，带着点茫然的试探"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "指针？钟楼的指针不是早就停在钟面上了吗？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "满是疑惑，重音放在\"指针\"两个字上"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "anxious"
+        },
+        {
+          "text": "不是那个，是遗失的那根，我要在夏末之前找到它，不然就来不及了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "anxious",
+          "voice_style": "语气带着急切，尾音微微发颤"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "thinking"
+        },
+        {
+          "text": "遗失的指针？我从小在这长大，从来没听说过还有这种东西。你是谁？怎么会来这里？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "带着探究的语气，语速稍慢"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "confused"
+        },
+        {
+          "text": "我...我也记不清我是谁了，我只记得我要找那根指针，其他的...都想不起来了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "confused",
+          "voice_style": "声音越来越小，带着失落的气音"
+        },
+        {
+          "text": "风卷着老槐树的落叶从两人之间吹过，星璃脚边的地面上落了一层细碎的金色细灰，被太阳照得泛着淡淡的柔光，像撒了一把碾碎的星星。",
+          "type": "narration",
+          "voice_style": "轻缓的叙述，带点梦幻感",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0032.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch01_2.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "你失忆了？那你家人呢？要不要我帮你报警？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "语气里带着关切，语速加快"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "normal"
+        },
+        {
+          "text": "不用啦，我只有找到指针才能想起其他的事。对了，你是来拍钟楼的吗？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "normal",
+          "voice_style": "很快收起失落的情绪，语气重新变得轻快，带着点好奇"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "嗯，摄影社的作业，要拍即将消失的风景。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "语气回到平缓，带着点淡淡的怅然"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "那你能不能帮我一起找指针呀？我对这里不熟，你肯定知道很多地方对不对？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "语气带着期待，尾音上扬，像撒娇的小猫"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "啊？这...我今天本来打算拍够照片就回家的...",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "带着犹豫，语气纠结，尾音拖得很长"
+        },
+        {
+          "text": "林夏的话音刚落，风就把钟楼檐角的铜铃吹得叮当作响，星璃站在树影里看着他，眼睛亮得像盛了整片夏天的日光。",
+          "type": "narration",
+          "voice_style": "轻缓叙述，带点微妙的悸动",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0050.wav"
+        },
+        {
+          "text": "他捏了捏手里的胶片机，突然想起刚才拍的那张钟楼的照片，心里某个软乎乎的地方轻轻动了一下。",
+          "type": "narration",
+          "voice_style": "放轻语气，像说秘密一样",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0051.wav"
+        },
+        {
+          "text": "好吧，不过我只能帮你找两个小时，太晚回去我妈该催我吃饭了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "无奈又心软的语气，带着点自己都没察觉的笑意"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "太好了！谢谢你！你叫什么名字呀？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "欢快的语气，带着毫不掩饰的开心，音量都提高了些"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "我叫林夏，树林的林，夏天的夏。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气放松下来，带着浅浅的笑意"
+        },
+        {
+          "text": "蝉鸣声又一次响了起来，热风裹着老槐树的花香吹过，远处传来卖海盐冰棍的小贩的吆喝声。林夏看着眼前笑眼弯弯的陌生少女，突然觉得这个原本注定平淡的暑假，好像要发生什么不一样的事了。",
+          "type": "narration",
+          "voice_style": "舒缓轻柔，留有余韵",
+          "voice": "assets/voice/old_clocktower_area__encounter/__narrator___0059.wav"
+        },
+        {
+          "type": "wait"
+        }
+      ],
+      "background": "assets/backgrounds/old_clocktower_area__encounter.jpg",
+      "description": ""
+    },
+    "old_clocktower_area__demolition": {
+      "name": "old_clocktower_area__demolition",
+      "origin": "main",
+      "commands": [
+        {
+          "text": "第七章 · 时之沙的告别",
+          "type": "chapter_title"
+        },
+        {
+          "src": "backgrounds/old_clocktower_area__demolition.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/bittersweet.mp3",
+          "type": "bgm",
+          "fadeIn": 2000
+        },
+        {
+          "text": "清晨六点的滨海小镇还浸在薄凉的雾气里，旧钟楼周围拉着明黄色的警戒线，穿橙色工装的工人三三两两靠在工程车边交谈，防尘布被风掀起一角，卷着细微的水泥灰蹭过路边盛放的凤凰花，甜香里混着一点涩味。",
+          "type": "narration",
+          "voice_style": "平缓低沉，带轻微呼吸感，节奏偏慢",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0003.wav"
+        },
+        {
+          "text": "警戒线外的梧桐树下，林夏背着洗得发白的帆布包站了快一个小时，挂在脖子上的旧胶片机被掌心焐得温热，他指尖反复摩挲着相机侧边磨出的包浆，视线一刻也没离开过钟楼顶端生锈的钟盘。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0004.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "口袋里的黑胶带电子表发出滴滴的声响，指向六点十五分，距离预定的爆破时间还有十五分钟，林夏咬了咬下唇，低头翻了翻相机包的侧袋。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0006.wav"
+        },
+        {
+          "text": "说好今天要一起拍最后一张照片的……你怎么还没来。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "声音压得很低，带着点不易察觉的颤抖，像在自言自语"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "text": "话音刚落，他忽然看见警戒线内的钟楼台阶上，站着那个穿白裙子的熟悉身影，星璃垂着胳膊站在晨雾里，头发被风掀得轻轻晃，周围的工人好像完全看不到她，径直从她身侧走了过去。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0009.wav"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "我在这里呀，林夏。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "轻快透亮，像风吹过风铃的声音，带着点笑意"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "星璃？你怎么在里面？快出来，马上就要爆破了很危险！",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "音量陡然拔高，带着慌乱，尾音发颤"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "gentle"
+        },
+        {
+          "text": "没关系的，我本来就属于这里呀。你忘了吗？我是这座钟楼的记忆呀。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "gentle",
+          "voice_style": "温柔平缓，没有一丝慌乱，像在说一件再平常不过的事"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "sad"
+        },
+        {
+          "text": "什么意思……你之前说的找到遗失的指针，难道就是……",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "sad",
+          "voice_style": "声音发哑，话到一半卡了壳，喉咙像堵了棉花"
+        },
+        {
+          "text": "林夏忽然想起之前星璃蹲在钟楼的台阶上，晃着脚跟他说，指针是用来记录时间的，只要有人记得，时间就不会真的消失。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0021.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "对呀，我找到啦。指针就是你呀，林夏。你愿意替我记住这座钟楼，记住这个夏天的所有事，对不对？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "语气轻快，带着雀跃的笑意，尾音微微上扬"
+        },
+        {
+          "text": "星璃的裙角开始泛起细碎的金色光点，风一吹就有细沙似的碎屑从她袖口飘出来，她站在晨光里笑，整个人越来越透明，像下一秒就要融进雾里。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0025.wav"
+        },
+        {
+          "text": "你不是一直不知道未来要做什么吗？去做摄影师吧，去拍那些快要消失的风景，去替所有没办法留下来的东西，留住它们的记忆。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "温柔恳切，语速稍慢，每个字都咬得很轻"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "sad"
+        },
+        {
+          "text": "星璃！你别走——",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "sad",
+          "voice_style": "带着哭腔的嘶吼，音量很大，尾音破了音"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch05_xing_1.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "sad"
+        },
+        {
+          "src": "se/wind_blow.mp3",
+          "type": "se"
+        },
+        {
+          "text": "话音落下的瞬间，星璃的身影彻底碎成了漫天金色的细沙，被夏风卷着飘向林夏的方向，擦过他的脸颊时带着一点温温热热的触感，下一秒就散得无影无踪，好像从来没有出现过。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0034.wav"
+        },
+        {
+          "text": "林夏僵站在原地，指尖还残留着金沙蹭过的温度，眼泪毫无预兆地砸在相机的机身上，晕开一小片湿痕。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0035.wav"
+        },
+        {
+          "text": "他下意识地抬手去摸身侧的帆布包，指尖触到一个冰凉的玻璃物体，掏出来才发现是个掌心大的磨砂小瓶，里面满满当当装着的，正是刚才那些金色的细沙。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0036.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch05_xing_2.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "sad"
+        },
+        {
+          "text": "这是……你留给我的？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "sad",
+          "voice_style": "带着鼻音，声音软下来，像在对着空气问话"
+        },
+        {
+          "text": "我知道了……我会的。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "sad",
+          "voice_style": "带着哭腔，声音很轻却异常坚定"
+        },
+        {
+          "text": "远处的工地传来广播的倒计时声，穿着橙色工装的工人开始有序撤离到安全区域，林夏把小玻璃瓶子小心地塞进帆布包的最内层，抬手抹了把脸上的泪。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0042.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "serious"
+        },
+        {
+          "text": "我会拍下所有快要消失的东西，我会替你记住这个夏天，记住这座钟楼的。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气坚定，没有丝毫犹豫，每个字都掷地有声"
+        },
+        {
+          "text": "他举起挂在脖子上的旧胶片机，镜头对准晨雾里的旧钟楼，指尖按下快门的瞬间，远处传来爆破的闷响。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0045.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch05_xing_3.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "flash",
+          "color": "#FFFFFF",
+          "duration": 500
+        },
+        {
+          "src": "se/demolition_low.mp3",
+          "type": "se"
+        },
+        {
+          "text": "尘土混着凤凰花的甜香席卷而来，金色的晨光落在他扬起的侧脸上，眼角还泛着红，嘴角却带着浅淡的笑意。",
+          "type": "narration",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0050.wav"
+        },
+        {
+          "text": "夏末的风卷着时之沙轻轻掠过，旧钟楼的故事落幕了，而林夏的故事，才刚刚开始。",
+          "type": "narration",
+          "voice_style": "平缓温柔，带着点释然的暖意，节奏偏慢",
+          "voice": "assets/voice/old_clocktower_area__demolition/__narrator___0051.wav"
+        },
+        {
+          "type": "end",
+          "ending_id": "end_normal_xing"
+        }
+      ],
+      "background": "assets/backgrounds/old_clocktower_area__demolition.jpg",
+      "description": ""
+    },
+    "alley_osmanthus_cake_shop__daily": {
+      "name": "alley_osmanthus_cake_shop__daily",
+      "origin": "main",
+      "commands": [
+        {
+          "type": "jump",
+          "target": "old_clocktower_area__seekhelp"
+        },
+        {
+          "text": "第二章 · 暗藏的心事与邀约",
+          "type": "chapter_title"
+        },
+        {
+          "src": "backgrounds/alley_osmanthus_cake_shop__daily.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/warm_nostalgic.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "夏末的风裹着甜腻的桂花香钻进巷口，老梧桐树上的蝉鸣比上月弱了不少，只余下几声拖得悠长的余响。",
+          "type": "narration",
+          "voice_style": "舒缓轻柔，带细碎的怀旧感",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0004.wav"
+        },
+        {
+          "text": "木质柜台的糕香混着晒透的老木头气息飘出来，落在青石板路上，混着几朵被风吹落的米黄色桂花碎。",
+          "type": "narration",
+          "voice_style": "语速平缓，气息放松",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0005.wav"
+        },
+        {
+          "text": "刷着淡蓝色漆的店门柱边，林夏斜靠着墙，指尖无意识转着挂在脖子上的旧胶片机挂绳，手腕上黑胶带电子表的指针正指向下午三点二十分。",
+          "type": "narration",
+          "voice_style": "带一丝不易察觉的忐忑，语气偏低",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0006.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "thinking"
+        },
+        {
+          "text": "距离和苏伊诺约定的时间已经过了十分钟，这是她这周第三次迟到。过去七天里她总躲着自己的眼神，问起近况也总是含糊岔开，林夏心里的疑惑越攒越满。",
+          "type": "narration",
+          "voice_style": "带困惑的低沉语气，语速稍慢",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0008.wav"
+        },
+        {
+          "text": "巷口传来帆布鞋踩过石板路的哒哒声，由远及近，林夏抬眼望过去，就看见苏伊诺攥着书包带一路小跑过来，额角沾着细汗，发梢还别着一朵新鲜的小桂花。",
+          "type": "narration",
+          "voice_style": "略带一丝明朗的起伏，对应脚步声的动态",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0009.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "抱歉抱歉！刚才出门的时候帮我妈整理了要寄的包裹，耽搁了好一会儿。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "embarrassed",
+          "voice_style": "带轻轻的喘气声，刻意把语气放得轻快，藏住尾音的发飘"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "没事，我也刚到没多久。老板已经把我们常点的桂花糕留好了，特意给你加了双倍糖。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "温和放松，刻意压下心里的疑惑，语气放得自然"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "哇，还是你懂我！这家的桂花糕加双倍糖才够味，我上周还想着来吃来着。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "刻意提高的雀跃感，却没什么真实的笑意，像在演给自己看"
+        },
+        {
+          "text": "她接过林夏递过来的纸盒子，指尖碰到对方的手时飞快缩了一下，低头拆包装的动作快得有些慌乱。",
+          "type": "narration",
+          "voice_style": "轻柔，带一点微妙的停顿感",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0019.wav"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "thinking"
+        },
+        {
+          "text": "对了，上周我问你阿姨最近工作是不是很忙，你还没回答我呢，看你最近好像经常要在家帮忙？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "语气放得随意，却藏着试探的意味，语速稍慢"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "normal"
+        },
+        {
+          "text": "啊？哦还好啦，就是她最近要调去外地工作，提前整理些东西寄过去而已，不是什么大事。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "normal",
+          "voice_style": "语气一下子僵了半拍，很快又掩饰过去，刻意说得轻描淡写"
+        },
+        {
+          "text": "哎你快尝尝啊，这次的桂花糕好像比上次的更糯，咬开还有桂花瓣在里面呢！",
+          "type": "dialog",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "故意拔高语气转移话题，语速比刚才快了不少"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "嗯，是挺好吃的。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "没再追问，语气带点不易察觉的失落，放得很轻"
+        },
+        {
+          "text": "林夏咬了一口温热的桂花糕，甜腻的糖味在舌尖散开，他却尝不出上周吃时的明朗味道。他知道苏伊诺在瞒着什么，却不想逼她说出不想说的话。",
+          "type": "narration",
+          "voice_style": "低沉，带点怅然的停顿",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0030.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "normal"
+        },
+        {
+          "text": "对了，夏日祭下周就开始了，你……到时候有空吗？我想和你一起去放河灯。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "normal",
+          "voice_style": "语气放得很轻，带着小心翼翼的试探，尾音几乎要飘走"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "啊？当然有空啊，我之前还想约你来着。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "带点猝不及防的惊讶，随即浮起明显的笑意，语气亮了起来"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "那就说定了哦！到时候我在巷口等你，可不许迟到。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "这次的笑意真切了不少，尾音带着点轻快的上扬，像终于放下了什么心事"
+        },
+        {
+          "text": "风又吹过巷口，带落了几朵桂花落在纸盒子上，苏伊诺捏着桂花糕的指尖微微泛白，脸上的笑容却甜得和手里的糕一样。",
+          "type": "narration",
+          "voice_style": "轻柔，带点微妙的酸涩感，语速缓慢",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0040.wav"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "text": "两个人就着桂香吃完了一整盒桂花糕，谁都没再提刚才没说出口的疑问，只有梧桐树上的蝉鸣拖得悠长，像是藏着整个夏末的秘密。",
+          "type": "narration",
+          "voice_style": "舒缓怀旧，带点怅然的余韵",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0042.wav"
+        }
+      ],
+      "background": "assets/backgrounds/alley_osmanthus_cake_shop__daily.jpg",
+      "description": ""
+    },
+    "old_clocktower_area__findpointer": {
+      "name": "old_clocktower_area__findpointer",
+      "origin": "main",
+      "commands": [
+        {
+          "type": "set",
+          "value": "\"xing\"",
+          "variable": "route"
+        },
+        {
+          "text": "第六章 · 遗失指针的真相",
+          "type": "chapter_title"
+        },
+        {
+          "src": "backgrounds/old_clocktower_area__findpointer.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/soft_nostalgic.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "凌晨五点的旧钟楼内部，空气里混着金属锈蚀的气味和窗外飘来的咸湿海风，漏进来的天光把悬在半空的灰尘照成细细的银线。",
+          "type": "narration",
+          "voice_style": "语气平缓轻柔，带着清晨的朦胧感",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0004.wav"
+        },
+        {
+          "text": "半掩的木门缝里漏进来风，把门口贴的拆除通知吹得哗啦响，通知边角已经卷得发脆，下面用彩色粉笔歪歪扭扭写了好多镇上孩子的留言，全是舍不得钟楼的稚嫩话语。",
+          "type": "narration",
+          "voice_style": "语气带着淡淡的怅然，语速稍慢",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0005.wav"
+        },
+        {
+          "text": "林夏蹲在巨大的钟盘齿轮下方，后背的牛仔外套已经被夜露浸得发潮，手里的手电筒光晃过密密麻麻的齿槽，留下一圈晃动的暖黄光斑。",
+          "type": "narration",
+          "voice_style": "平缓叙述，带着熬夜后的疲惫感",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0006.wav"
+        },
+        {
+          "text": "他和星璃已经找了整整七个小时，从日落找到天光大亮，鞋底沾了厚厚一层齿轮缝里漏出来的积灰，裤脚还蹭上了好几块锈迹。",
+          "type": "narration",
+          "voice_style": "同上",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0007.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "星璃，你要不要歇会？我再把东侧的齿轮群搜一遍就好。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "声音带着熬夜后的沙哑，语气满是关切"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "normal"
+        },
+        {
+          "text": "我不累！我感觉……它就在附近，我能闻见它的味道。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "normal",
+          "voice_style": "语气带着强撑的精神，尾音有点发颤，藏着急切的期待"
+        },
+        {
+          "text": "星璃扎着的高马尾散了几缕碎发，额角沾着薄汗，脸颊上还有蹭到的黑灰，却半点都不在意，只顾着趴在齿轮上仔细摸索。",
+          "type": "narration",
+          "voice_style": "带点软乎乎的怜爱感，语速稍缓",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0013.wav"
+        },
+        {
+          "text": "她指尖蹭过齿轮边缘沾到的金色细灰，被天光照得泛出细碎的柔光，凑到鼻尖闻了闻，眼睛瞬间亮得像盛了星星。",
+          "type": "narration",
+          "voice_style": "语气带点惊喜的上扬",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0014.wav"
+        },
+        {
+          "text": "你看这个！这是时之沙哦，是钟楼攒了一百年的回忆碎末，有它的地方就离指针不远啦。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "语气雀跃，带着小孩子炫耀宝贝的得意感"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "thinking"
+        },
+        {
+          "text": "时之沙？我之前来拍照的时候也见过，还以为是生锈掉的金属屑呢。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "thinking",
+          "voice_style": "带着点好奇的软语气，熬夜的疲惫都淡了几分"
+        },
+        {
+          "text": "林夏揉了揉酸涩的眼睛，把挂在脖子上的旧胶片机往怀里拢了拢，蹲久的腿麻得厉害，站起来的时候晃了晃，扶着旁边的齿轮才站稳。",
+          "type": "narration",
+          "voice_style": "平缓叙述，带点轻微的笑意",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0019.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "surprised"
+        },
+        {
+          "text": "找到了！林夏你快过来看！",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "surprised",
+          "voice_style": "音量突然拔高，带着抑制不住的狂喜，尾音都在抖"
+        },
+        {
+          "text": "星璃半个身子探进齿轮的缝隙里，指尖夹着一枚巴掌大的铜制指针，表面刻着歪歪扭扭的渔民名字，边缘被岁月磨得发亮。",
+          "type": "narration",
+          "voice_style": "语气带着释然的惊喜，语速稍快",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0023.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "真的找到了？我们找了一整夜的……就是这个？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "语气带着不可置信的错愕，还有松了口气的释然"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "对！就是它！你看上面刻的陈阿公的名字，当年就是他帮钟楼换的指针，我记得清清楚楚。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "带着哭腔的笑意，声音哽咽却亮得惊人"
+        },
+        {
+          "text": "星璃捧着指针踮起脚，把它卡回钟盘中央缺失的卡槽里，咔哒一声轻响，停滞了十几年的旧钟楼突然发出低沉的嗡鸣，所有齿轮都慢慢转动起来。",
+          "type": "narration",
+          "voice_style": "语气放轻，带着点神圣的氛围感",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0030.wav"
+        },
+        {
+          "text": "细碎的金色时之沙从齿轮缝里飘出来，落得两个人满头满身，像下了一场细小的金雨，空气里都浮着淡淡的暖香。",
+          "type": "narration",
+          "voice_style": "语气温柔梦幻，语速放缓",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0031.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch04_xing_1.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "serious"
+        },
+        {
+          "text": "星璃……你是不是有什么事要告诉我？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气放得很轻，带着早就察觉不对的小心翼翼"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "sad"
+        },
+        {
+          "text": "嗯。其实我不是普通的女孩子，我是这座钟楼的记忆化身。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "sad",
+          "voice_style": "语气很平静，像在说一件早就准备好要讲的事，尾音带着极淡的难过"
+        },
+        {
+          "text": "星璃指尖碰了碰转动的齿轮，指腹穿过冰凉的金属，像碰过一片不存在的幻影，金色的沙粒从她指缝里漏下去，没有留下半点痕迹。",
+          "type": "narration",
+          "voice_style": "语气带着淡淡的怅然，语速极慢",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0040.wav"
+        },
+        {
+          "text": "等钟楼被拆除的那天，我就会跟着消失了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "sad",
+          "voice_style": "声音很轻，像被风吹散的灰尘，没有哭腔却听得人心脏发紧"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "sad"
+        },
+        {
+          "text": "怎么会……那我们剩下的时间还有多久？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "sad",
+          "voice_style": "声音哑得厉害，喉结滚动了好几次才问出口"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "三天哦，还有三天施工队才会来。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "故意说得轻快，像在说一件值得开心的事，尾音却还是带着点颤"
+        },
+        {
+          "text": "林夏，你能不能陪我逛完整个小镇？我想把所有的回忆都攒起来，带走。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "语气带着小小的恳求，眼睛亮晶晶的看着他，像盛了整片星光"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "好。三天时间，我们把小镇所有的地方都走一遍，我给你拍好多好多照片，全部洗出来给你。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气带着故作轻松的坚定，眼眶泛红却还是弯着唇笑"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "text": "钟楼的时针慢慢指向六点，清晨的第一缕阳光透过钟盘的玻璃照进来，落在两个人交叠的影子上，镀上一层温暖的金边。",
+          "type": "narration",
+          "voice_style": "语气温柔舒缓，带着淡淡的暖意",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0053.wav"
+        },
+        {
+          "text": "金色的时之沙还在慢慢飘着，把这个夏末的清晨，拉得格外漫长，像要把这一刻的温度，永远刻在钟楼的记忆里。",
+          "type": "narration",
+          "voice_style": "语气带着怅然的温柔，语速极慢",
+          "voice": "assets/voice/old_clocktower_area__findpointer/__narrator___0054.wav"
+        },
+        {
+          "type": "jump",
+          "target": "town_entrance_grocery__xing_date"
+        }
+      ],
+      "background": "assets/backgrounds/old_clocktower_area__findpointer.jpg",
+      "description": ""
+    },
+    "town_entrance_grocery__firstmeet": {
+      "name": "town_entrance_grocery__firstmeet",
+      "origin": "main",
+      "commands": [
+        {
+          "type": "jump",
+          "target": "alley_osmanthus_cake_shop__daily"
+        },
+        {
+          "src": "backgrounds/town_entrance_grocery__firstmeet.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/soft_summer_day.mp3",
+          "type": "bgm",
+          "fadeIn": 1000
+        },
+        {
+          "text": "两人沿着被晒得发软的柏油路走了近十分钟，镇口那家开了二十多年的杂货铺就撞进了视线。",
+          "type": "narration",
+          "voice_style": "舒缓慵懒，带着夏日热风的轻质感",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0003.wav"
+        },
+        {
+          "text": "奶黄色的外墙掉了好几块墙皮，露出里面浅灰的砖，玻璃门上新贴的橘子汽水广告被太阳烤得卷了边，风一吹就哗啦哗啦响。",
+          "type": "narration",
+          "voice_style": "平缓，带点细碎的画面感",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0004.wav"
+        },
+        {
+          "text": "林夏攥了攥挂在脖子上的胶片机挂绳，想起刚才远远听见的冰棍吆喝声，脚步不由快了半分。",
+          "type": "narration",
+          "voice_style": "轻柔，贴合少年的细微心理活动",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0005.wav"
+        },
+        {
+          "text": "刚才听见卖冰棍的吆喝声，应该就是这家店在卖，要吃吗？我请你。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气轻快，带着邀人分享的腼腆笑意"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "normal"
+        },
+        {
+          "text": "冰棍？是咸的还是甜的？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "normal",
+          "voice_style": "懵懂茫然，尾音微微上扬，像在确认陌生的名词"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "海盐味的是带点咸的，奶砖是纯甜的，你想吃哪种？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "带着笑意，语速放缓，像在哄小朋友"
+        },
+        {
+          "text": "星璃偏头想了两秒，指尖轻轻戳了戳泡沫箱上印着的海盐冰棍图案。",
+          "type": "narration",
+          "voice_style": "轻柔，带点细碎的俏皮感",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0013.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "我要这个，带咸的。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "语气明快，像拿到了心仪玩具的小孩子"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "老板，两根海盐冰棍，多少钱？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "平常的语气，带着点被热气熏出来的微哑"
+        },
+        {
+          "text": "穿白色背心的老板叼着蒲扇从店里走出来，扫了一眼两人，摆了摆手。",
+          "type": "narration",
+          "voice_style": "随意生活化，贴合小镇老板的形象",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0020.wav"
+        },
+        {
+          "text": "“三块钱，小伙子陪妹妹出来玩啊？”老板粗糙的手指捏过两枚硬币，笑着调侃了一句。",
+          "type": "narration",
+          "voice_style": "粗哑洪亮，带着中年人的爽朗",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0021.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "我不是他妹妹。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "embarrassed",
+          "voice_style": "有点急，尾音轻轻发颤，带着无措"
+        },
+        {
+          "text": "林夏拿着冰棍的手顿了顿，耳尖瞬间也烧了起来，连忙摆手解释。",
+          "type": "narration",
+          "voice_style": "轻快，带点尴尬的氛围感",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0025.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "不是不是，我们就是刚认识的朋友，您误会了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "慌乱，语速比平常快半拍，耳根发烫"
+        },
+        {
+          "text": "老板闻言哈哈笑了两声，挥了挥蒲扇就转身进了店，留两个站在太阳底下的人僵在原地，连冰棍的冰碴子化了滴在手背上都没察觉。",
+          "type": "narration",
+          "voice_style": "带点忍俊不禁的轻松感",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0029.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "诶，化了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "带着笑意，语气轻松，打破尴尬的氛围"
+        },
+        {
+          "text": "林夏才反应过来，连忙抬手蹭掉手背上的冰水，撕开冰棍的包装纸，冰爽的甜味混着淡淡的咸味瞬间漫开在空气里。",
+          "type": "narration",
+          "voice_style": "舒缓，贴合夏日冰品的爽感",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0033.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "对了，你说你要找遗失的指针，你知道大概在什么地方吗？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "恢复平静，语气带着好奇"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "thinking"
+        },
+        {
+          "text": "不知道，我只知道，要在夏末之前找到，不然我就会消失了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "thinking",
+          "voice_style": "语气淡淡的，像在说别人的事，却藏着不易察觉的失落"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "消失？什么意思？",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "语气骤然收紧，带着不敢置信"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "normal"
+        },
+        {
+          "text": "不知道，我脑子里只有这个念头，找不到指针的话，我就不存在了。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "normal",
+          "voice_style": "懵懂，没有太多情绪起伏，却莫名让人觉得难过"
+        },
+        {
+          "text": "风卷着梧桐叶擦过地面，发出沙沙的声响，远处钟楼的钟声敲了三下，闷闷的，像隔着一层厚厚的水。",
+          "type": "narration",
+          "voice_style": "低沉舒缓，带点淡淡的怅然",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0046.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "serious"
+        },
+        {
+          "text": "那我帮你一起找吧，反正我暑假也没什么事，刚好要在镇上拍照片。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气认真，带着笃定的暖意"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "真的吗？谢谢你！",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "惊喜，尾音上扬，眼睛亮得像盛了星星"
+        },
+        {
+          "text": "星璃咬了一口冰棍，冰得她皱了皱鼻子，嘴角却翘得老高，露出两个浅浅的梨涡。",
+          "type": "narration",
+          "voice_style": "轻柔温暖，带点甜意",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0053.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "cg/ch01_3.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "林夏咬着冰棍看着她笑，相机挂绳硌在胸口的位置，暖暖的，他突然觉得这个暑假要做的事，好像又多了一件。",
+          "type": "narration",
+          "voice_style": "舒缓轻柔，留有余韵",
+          "voice": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0057.wav"
+        },
+        {
+          "type": "wait"
+        }
+      ],
+      "background": "assets/backgrounds/town_entrance_grocery__firstmeet.jpg",
+      "description": ""
+    },
+    "town_entrance_grocery__xing_date": {
+      "name": "town_entrance_grocery__xing_date",
+      "origin": "main",
+      "commands": [
+        {
+          "src": "backgrounds/town_entrance_grocery__xing_date.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/warm_nostalgic.mp3",
+          "type": "bgm",
+          "fadeIn": 1500
+        },
+        {
+          "text": "清晨的风裹着咸咸的海腥味吹过巷口，杂货店门口挂的贝壳风铃叮铃晃了晃，掉下来几点沾在壳上的细沙。",
+          "type": "narration",
+          "voice_style": "温柔舒缓，带着清晨海边的潮湿感",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0002.wav"
+        },
+        {
+          "text": "刷着天蓝色漆的木质店门半开着，冰柜运转的嗡嗡声飘出来，混着老陈皮和话梅的酸甜气息，扑得人鼻尖发痒。",
+          "type": "narration",
+          "voice_style": "语调轻快，带着点清甜的气息",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0003.wav"
+        },
+        {
+          "text": "林夏攥着挂在脖子上的胶片机背带，指尖还留着刚才在钟楼摸到的金属齿轮冰凉的触感，脚步顿在杂货店的台阶下。",
+          "type": "narration",
+          "voice_style": "语气平缓，带着淡淡的怅然",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0004.wav"
+        },
+        {
+          "text": "他抬头望了眼店招上被晒得褪色的\"阿婆杂货\"四个字，想起小时候自己总攥着五毛钱来这里买橘子糖，嘴角不自觉弯了弯。",
+          "type": "narration",
+          "voice_style": "带点怀念的笑意，语气放松",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0005.wav"
+        },
+        {
+          "text": "身侧忽然传来布料摩擦的轻响，星璃攥着裙摆的边角凑到他身边，发梢沾着点路边狗尾巴草的绒毛，眼睛亮得像浸了阳光的碎玻璃。",
+          "type": "narration",
+          "voice_style": "语调软下来，带着点雀跃的质感",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0006.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "想吃冰棒吗？阿婆做的橘子味的，特别好吃。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气温和，带着点讨好的笑意"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "好呀好呀！我刚才站在门口就闻到味道了，还以为你没注意到呢。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "软乎乎的雀跃，尾音高高扬起"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "怎么会，我记着呢，你上次看到路边小孩吃冰棒，盯着人看了三分钟。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "带点调侃的笑意，语速稍快"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "我才没有！我就是好奇那个冰棒为什么是橙色的……",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "embarrassed",
+          "voice_style": "带点羞恼的软音，尾音拖得长长的"
+        },
+        {
+          "text": "星璃鼓着腮帮子偏过脸，耳尖悄悄泛起浅粉，攥着裙摆的手指紧了紧。",
+          "type": "narration",
+          "voice_style": "带点忍俊不禁的软感",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0018.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "好好好，是我看错了。我们进去买吧，等会化了就不好吃了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "带着笑意的妥协，语气软下来"
+        },
+        {
+          "text": "林夏伸手拉开杂货店的门，风铃又是一阵叮铃响，坐在柜台后织毛衣的阿婆抬起头，露出满脸褶皱的笑。",
+          "type": "narration",
+          "voice_style": "温柔平缓",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0022.wav"
+        },
+        {
+          "text": "阿婆，要两根橘子冰棒。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "熟稔的语气，带着少年的清亮"
+        },
+        {
+          "text": "阿婆应了声，拉开冰柜的门翻了翻，递出来两根裹着半透明塑料纸的冰棒，冰碴子沾在她粗糙的指节上。",
+          "type": "narration",
+          "voice_style": "语速平缓",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0024.wav"
+        },
+        {
+          "text": "\"小林啊，好久没来了，这是你女朋友啊？长得真俊。\"阿婆的声音慢悠悠的，像晒了很久的旧棉絮。",
+          "type": "narration",
+          "voice_style": "苍老缓慢，带着打趣的笑意",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0025.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "阿婆您别乱说……我们就是朋友。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "语气慌乱，耳尖泛红，语速不自觉变快"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "curious"
+        },
+        {
+          "text": "阿婆，女朋友是什么呀？",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "curious",
+          "voice_style": "软乎乎的好奇，完全没察觉到林夏的窘迫"
+        },
+        {
+          "text": "阿婆先是愣了愣，随即笑得更厉害了，手里的竹针都晃了晃。",
+          "type": "narration",
+          "voice_style": "带点忍俊不禁的平缓",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0032.wav"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "阿婆您别笑了，快给我们找钱吧，我们还要去拍照片呢。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "语气更慌了，几乎是在央求"
+        },
+        {
+          "text": "阿婆笑着把找的零钱塞到林夏手里，递了两张纸巾给他。\"快去吧快去吧，多拍点好看的照片，以后也好留个念想。\"",
+          "type": "narration",
+          "voice_style": "苍老温和，带着释然的暖意",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0036.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "谢谢阿婆！",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "乖巧软嫩，带着甜甜的笑意"
+        },
+        {
+          "text": "两个人走出杂货店，风一吹，冰棒的凉意顺着指尖漫上来，星璃迫不及待撕开塑料纸，咬了一大口。",
+          "type": "narration",
+          "voice_style": "轻快舒缓",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0040.wav"
+        },
+        {
+          "text": "哇！里面真的有橘子瓣！甜丝丝的，比我想象的还要好吃！",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "surprised",
+          "voice_style": "满是惊喜的雀跃，语调亮得像铃铛"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "我没骗你吧？慢点吃，没人跟你抢。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "无奈又宠溺的笑意，语速放缓"
+        },
+        {
+          "text": "林夏抬起手里的胶片机，对着星璃鼓着腮帮子嚼冰棒的样子按下快门，咔嚓一声轻响，把这个沾着冰碴子的清甜瞬间定格。",
+          "type": "narration",
+          "voice_style": "温柔舒缓，带着淡淡的暖意",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0045.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "src": "assets/cg/ch04_xing_2.jpg",
+          "mode": "full",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "吃完冰棒我们先去港口的老灯塔好不好？今天刚好开放，站在上面能看到整个海湾的景色，拍出来肯定好看。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "语气轻快，带着期待"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "xing_li",
+          "expression": "happy"
+        },
+        {
+          "text": "好呀！那拍完灯塔我们还去吃上次你说的海菜馄饨好不好？还有老街的桂花糕，我也想尝尝。",
+          "type": "dialog",
+          "character": "xing_li",
+          "expression": "happy",
+          "voice_style": "雀跃地掰着手指头数，尾音带着甜意"
+        },
+        {
+          "type": "hide",
+          "character": "xing_li",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "都听你的，三天时间，我们把所有你想吃的想玩的都逛遍，给你拍满满一胶卷的照片。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气带着坚定的暖意，眼眶微微泛红却还是笑着"
+        },
+        {
+          "text": "冰棒融化的糖水顺着星璃的手腕往下滴，她慌慌张张抬手去擦，撞得林夏的胳膊也沾了点黏糊糊的甜味。",
+          "type": "narration",
+          "voice_style": "带点轻快的笑意，语速稍快",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0056.wav"
+        },
+        {
+          "text": "风又吹过巷口，风铃叮铃晃着，远处传来渔船归港的鸣笛声，把夏末的日光拉得又软又长。",
+          "type": "narration",
+          "voice_style": "温柔舒缓，带着淡淡的怅然",
+          "voice": "assets/voice/town_entrance_grocery__xing_date/__narrator___0057.wav"
+        },
+        {
+          "type": "jump",
+          "target": "river_lantern_area__xing_date"
+        }
+      ],
+      "background": "assets/backgrounds/town_entrance_grocery__xing_date.jpg",
+      "description": ""
+    },
+    "alley_osmanthus_cake_shop__su_date": {
+      "name": "alley_osmanthus_cake_shop__su_date",
+      "origin": "main",
+      "commands": [
+        {
+          "src": "backgrounds/alley_osmanthus_cake_shop__su_date.jpg",
+          "type": "bg",
+          "transition": "fade"
+        },
+        {
+          "src": "bgm/nostalgic_warm.mp3",
+          "type": "bgm",
+          "fadeIn": 1500
+        },
+        {
+          "text": "青石板路的缝隙里长着细碎的三叶草，风卷着甜香往鼻腔里钻，是老巷口开了二十多年的桂花糕店飘出来的味道。",
+          "type": "narration",
+          "voice_style": "语气舒缓，带着点回忆的软意",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0002.wav"
+        },
+        {
+          "text": "木质的店门被摩挲得发亮，门帘上印着的桂花图案洗得发浅，蒸笼掀开时的白汽顺着屋檐往上飘，混着桂香漫得整条巷子都是。",
+          "type": "narration",
+          "voice_style": "放缓语速，气息软和",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0003.wav"
+        },
+        {
+          "text": "挂在门檐下的铜铃被风碰得叮当作响，老板爽朗的招呼声从店里飘出来，和记忆里从小到大听过的声音一模一样。",
+          "type": "narration",
+          "voice_style": "语气带点暖意，咬字轻",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0004.wav"
+        },
+        {
+          "text": "林夏指尖蹭了蹭外套口袋里的胶片机，脚步不自觉慢了半拍，小时候他总攥着五毛零花钱在这店门口徘徊，等苏伊诺放学一起凑钱买桂花糕。",
+          "type": "narration",
+          "voice_style": "平稳，带点回忆的怅然",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0005.wav"
+        },
+        {
+          "text": "苏伊诺走在他旁边，指尖勾着他的牛仔外套衣角，眼睛亮得像浸了蜜，盯着店里摞得整整齐齐的竹制蒸笼挪不开眼。",
+          "type": "narration",
+          "voice_style": "软一点，带点少女的雀跃感",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0006.wav"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "normal"
+        },
+        {
+          "text": "还记得吗？小学三年级你考了双百，拽着我跑了三条街来这买桂花糕，最后把自己那半块掉地上了，哭了半小时。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "带笑意的调侃，语速稍慢"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "你还好意思说！是谁当时把自己那半块分了我一半，最后馋得偷偷舔我手里的糕屑？",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "embarrassed",
+          "voice_style": "气鼓鼓的反驳，尾音带笑"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "那……那不是你硬塞给我的吗？行了不跟你扯，要几块？我请。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "耳朵发烫，语气有点慌，赶紧转移话题"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "两块！要刚蒸好的！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "雀跃的上扬语调，像小时候那样拖长了尾音"
+        },
+        {
+          "text": "老板应了一声，掀开蒸笼的瞬间热气扑了满脸，甜香瞬间裹住了俩人。林夏趁苏伊诺盯着桂花糕挪不开眼的功夫，悄悄跟老板多要了一勺糖霜。",
+          "type": "narration",
+          "voice_style": "带点小秘密的轻快语气",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0018.wav"
+        },
+        {
+          "text": "麻烦您把糖霜多撒在右边这块上，谢谢。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "normal",
+          "voice_style": "声音压得很低，怕旁边的苏伊诺听见"
+        },
+        {
+          "text": "老板了然地笑了笑，舀了满满一勺糖霜均匀撒在其中一块桂花糕上，用油纸包好递了过来。",
+          "type": "narration",
+          "voice_style": "带暖意的平缓语气",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0020.wav"
+        },
+        {
+          "text": "哇，谢谢老板！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "甜软的道谢，语气雀跃"
+        },
+        {
+          "text": "苏伊诺接过油纸包，直接把撒了糖霜的那一块递到林夏手里，自己拿了另一块，咬了一口眼睛瞬间弯成了月牙。",
+          "type": "narration",
+          "voice_style": "平缓带点意外的软意",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0022.wav"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "surprised"
+        },
+        {
+          "text": "你怎么……这块给你啊，我特意……",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "surprised",
+          "voice_style": "错愕，下意识说了半句话又赶紧停住，耳朵尖瞬间红了"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "我知道啊，你每次买桂花糕都多要一勺糖霜撒给我，我早就发现了。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "眼尾带笑，语气软乎乎的，带着点狡黠的得意"
+        },
+        {
+          "text": "我知道你爱吃原味的，所以这次特意留给你呀，甜的我吃你手里的就好。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "normal",
+          "voice_style": "语气认真，脸颊微微泛红，眼睛亮晶晶的盯着林夏"
+        },
+        {
+          "src": "assets/cg/ch04_su_2.jpg",
+          "mode": "half",
+          "type": "cg",
+          "transition": "fade"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "embarrassed"
+        },
+        {
+          "text": "哦……哦好。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "embarrassed",
+          "voice_style": "脑子一片空白，耳朵红得快要滴血，说话都有点结巴"
+        },
+        {
+          "text": "林夏咬了一口手里的桂花糕，糖霜的甜混着桂花的香在舌尖散开，甜得他心跳都快了半拍。",
+          "type": "narration",
+          "voice_style": "软乎乎的，带点悸动的慢语速",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0034.wav"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "sad"
+        },
+        {
+          "text": "以后我去了外地，就吃不到这么好吃的桂花糕了……外面的肯定都没有这家的味道。",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "sad",
+          "voice_style": "语气有点低落，尾音带着点鼻音"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "serious"
+        },
+        {
+          "text": "没关系，我每个月都给你寄，真空包装好寄过去，肯定和现做的味道差不了多少。等你回来我还带你来这买，老板要是搬走了我就找到他的新地址，肯定让你每次回来都能吃到。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "serious",
+          "voice_style": "语气非常认真，一字一句说得很慢，生怕自己说漏了什么"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "说话算话？",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "眼睛一下子亮起来，带着点湿意，嘴角翘得很高"
+        },
+        {
+          "type": "hide",
+          "character": "su_yi_nuo",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "left",
+          "character": "lin_xia",
+          "expression": "happy"
+        },
+        {
+          "text": "当然算话，我什么时候骗过你。吃完了我们去钟楼那边看看？好久没去那个秘密基地了。",
+          "type": "dialog",
+          "character": "lin_xia",
+          "expression": "happy",
+          "voice_style": "语气放松下来，带着笑意"
+        },
+        {
+          "type": "hide",
+          "character": "lin_xia",
+          "transition": "fadeOut"
+        },
+        {
+          "type": "show",
+          "position": "right",
+          "character": "su_yi_nuo",
+          "expression": "happy"
+        },
+        {
+          "text": "好啊！我还想看看我们之前埋的玻璃弹珠还在不在呢！",
+          "type": "dialog",
+          "character": "su_yi_nuo",
+          "expression": "happy",
+          "voice_style": "雀跃的，一下子就把刚才的低落抛到了脑后"
+        },
+        {
+          "text": "风把铜铃吹得叮当作响，苏伊诺咬着桂花糕走在前面，马尾甩得欢快，发梢还沾了一点细碎的糖霜。",
+          "type": "narration",
+          "voice_style": "平缓温暖，带点怅惘的甜意",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0050.wav"
+        },
+        {
+          "text": "林夏跟在她身后，指尖捏着剩下的半块桂花糕，甜香顺着风往鼻子里钻，连夏天的风都好像变得比刚才更软了一点。",
+          "type": "narration",
+          "voice_style": "同前，慢语速",
+          "voice": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0051.wav"
+        },
+        {
+          "type": "jump",
+          "target": "old_clocktower_area__childhood"
+        }
+      ],
+      "background": "assets/backgrounds/alley_osmanthus_cake_shop__su_date.jpg",
+      "description": ""
+    }
+  },
+  "_warnings": [],
+  "_diagnostics": {
+    "broken_jumps_fixed": [],
+    "missing_scene_backgrounds": [],
+    "missing_character_expressions": []
+  },
+  "meta": {
+    "cover": "assets/cover/cover.jpg"
+  },
+  "_asset_manifest": {
+    "voice/town_old_railway_station/__narrator___0008.wav": "assets/voice/town_old_railway_station/__narrator___0008.wav",
+    "voice/town_old_railway_station/__narrator___0009.wav": "assets/voice/town_old_railway_station/__narrator___0009.wav",
+    "voice/town_old_railway_station/__narrator___0003.wav": "assets/voice/town_old_railway_station/__narrator___0003.wav",
+    "voice/town_old_railway_station/__narrator___0006.wav": "assets/voice/town_old_railway_station/__narrator___0006.wav",
+    "voice/town_old_railway_station/__narrator___0004.wav": "assets/voice/town_old_railway_station/__narrator___0004.wav",
+    "voice/town_old_railway_station/__narrator___0025.wav": "assets/voice/town_old_railway_station/__narrator___0025.wav",
+    "voice/town_old_railway_station/__narrator___0005.wav": "assets/voice/town_old_railway_station/__narrator___0005.wav",
+    "voice/town_old_railway_station/__narrator___0043.wav": "assets/voice/town_old_railway_station/__narrator___0043.wav",
+    "voice/town_old_railway_station/__narrator___0049.wav": "assets/voice/town_old_railway_station/__narrator___0049.wav",
+    "backgrounds/old_clocktower_area_day.jpg": "assets/backgrounds/old_clocktower_area_day.jpg",
+    "backgrounds/old_clocktower_area.jpg": "assets/backgrounds/old_clocktower_area.jpg",
+    "voice/river_lantern_area__choice/__narrator___0004.wav": "assets/voice/river_lantern_area__choice/__narrator___0004.wav",
+    "voice/town_old_railway_station/__narrator___0014.wav": "assets/voice/town_old_railway_station/__narrator___0014.wav",
+    "voice/town_old_railway_station/__narrator___0022.wav": "assets/voice/town_old_railway_station/__narrator___0022.wav",
+    "cg/ch05_su_2.jpg": "assets/cg/ch05_su_2.jpg",
+    "voice/river_lantern_area__choice/__narrator___0017.wav": "assets/voice/river_lantern_area__choice/__narrator___0017.wav",
+    "voice/river_lantern_area__choice/__narrator___0014.wav": "assets/voice/river_lantern_area__choice/__narrator___0014.wav",
+    "voice/river_lantern_area__su_date/__narrator___0030.wav": "assets/voice/river_lantern_area__su_date/__narrator___0030.wav",
+    "voice/river_lantern_area__su_date/__narrator___0043.wav": "assets/voice/river_lantern_area__su_date/__narrator___0043.wav",
+    "voice/old_clocktower_area__seekhelp/__narrator___0003.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0003.wav",
+    "voice/old_clocktower_area__seekhelp/__narrator___0007.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0007.wav",
+    "voice/river_lantern_area__xing_date/__narrator___0002.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0002.wav",
+    "voice/river_lantern_area__xing_date/__narrator___0053.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0053.wav",
+    "characters/su_yi_nuo/angry.png": "assets/characters/su_yi_nuo/angry.png",
+    "voice/river_lantern_area__choice/__narrator___0005.wav": "assets/voice/river_lantern_area__choice/__narrator___0005.wav",
+    "voice/river_lantern_area__choice/__narrator___0018.wav": "assets/voice/river_lantern_area__choice/__narrator___0018.wav",
+    "voice/old_clocktower_area__seekhelp/__narrator___0004.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0004.wav",
+    "voice/old_clocktower_area__seekhelp/__narrator___0005.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0005.wav",
+    "voice/old_clocktower_area__seekhelp/__narrator___0039.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0039.wav",
+    "voice/river_lantern_area__xing_date/__narrator___0023.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0023.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0003.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0003.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0017.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0017.wav",
+    "voice/old_clocktower_area__encounter/__narrator___0005.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0005.wav",
+    "voice/old_clocktower_area__encounter/__narrator___0009.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0009.wav",
+    "voice/river_lantern_area__choice/__narrator___0006.wav": "assets/voice/river_lantern_area__choice/__narrator___0006.wav",
+    "voice/river_lantern_area__choice/__narrator___0019.wav": "assets/voice/river_lantern_area__choice/__narrator___0019.wav",
+    "voice/river_lantern_area__choice/__narrator___0022.wav": "assets/voice/river_lantern_area__choice/__narrator___0022.wav",
+    "cg/ch01_2.jpg": "assets/cg/ch01_2.jpg",
+    "voice/river_lantern_area__xing_date/__narrator___0003.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0003.wav",
+    "backgrounds/alley_osmanthus_cake_shop_day.jpg": "assets/backgrounds/alley_osmanthus_cake_shop_day.jpg",
+    "backgrounds/alley_osmanthus_cake_shop.jpg": "assets/backgrounds/alley_osmanthus_cake_shop.jpg",
+    "voice/river_lantern_area__xing_date/__narrator___0036.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0036.wav",
+    "voice/river_lantern_area__choice/__narrator___0008.wav": "assets/voice/river_lantern_area__choice/__narrator___0008.wav",
+    "cg/ch05_su_1.jpg": "assets/cg/ch05_su_1.jpg",
+    "voice/river_lantern_area__choice/__narrator___0024.wav": "assets/voice/river_lantern_area__choice/__narrator___0024.wav",
+    "voice/river_lantern_area__su_date/__narrator___0003.wav": "assets/voice/river_lantern_area__su_date/__narrator___0003.wav",
+    "voice/river_lantern_area__su_date/__narrator___0034.wav": "assets/voice/river_lantern_area__su_date/__narrator___0034.wav",
+    "voice/river_lantern_area__su_date/__narrator___0047.wav": "assets/voice/river_lantern_area__su_date/__narrator___0047.wav",
+    "voice/river_lantern_area__su_date/__narrator___0061.wav": "assets/voice/river_lantern_area__su_date/__narrator___0061.wav",
+    "voice/old_clocktower_area__seekhelp/__narrator___0006.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0006.wav",
+    "backgrounds/river_lantern_area_day.jpg": "assets/backgrounds/river_lantern_area_day.jpg",
+    "backgrounds/river_lantern_area.jpg": "assets/backgrounds/river_lantern_area.jpg",
+    "voice/old_clocktower_area__childhood/__narrator___0007.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0007.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0018.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0018.wav",
+    "voice/river_lantern_area__choice/__narrator___0011.wav": "assets/voice/river_lantern_area__choice/__narrator___0011.wav",
+    "cover/cover.jpg": "assets/cover/cover.jpg",
+    "voice/river_lantern_area__choice/__narrator___0026.wav": "assets/voice/river_lantern_area__choice/__narrator___0026.wav",
+    "voice/river_lantern_area__su_date/__narrator___0004.wav": "assets/voice/river_lantern_area__su_date/__narrator___0004.wav",
+    "voice/old_clocktower_area__seekhelp/__narrator___0008.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0008.wav",
+    "cg/ch03_1.jpg": "assets/cg/ch03_1.jpg",
+    "voice/old_clocktower_area__seekhelp/__narrator___0041.wav": "assets/voice/old_clocktower_area__seekhelp/__narrator___0041.wav",
+    "voice/river_lantern_area__xing_date/__narrator___0004.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0004.wav",
+    "voice/river_lantern_area__xing_date/__narrator___0047.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0047.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0006.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0006.wav",
+    "voice/town_old_railway_station/__narrator___0053.wav": "assets/voice/town_old_railway_station/__narrator___0053.wav",
+    "voice/river_lantern_area__su_date/__narrator___0005.wav": "assets/voice/river_lantern_area__su_date/__narrator___0005.wav",
+    "voice/river_lantern_area__su_date/__narrator___0008.wav": "assets/voice/river_lantern_area__su_date/__narrator___0008.wav",
+    "characters/su_yi_nuo/sad.png": "assets/characters/su_yi_nuo/sad.png",
+    "voice/river_lantern_area__choice/__narrator___0013.wav": "assets/voice/river_lantern_area__choice/__narrator___0013.wav",
+    "cg/ch05_su_3.jpg": "assets/cg/ch05_su_3.jpg",
+    "voice/river_lantern_area__choice/__narrator___0021.wav": "assets/voice/river_lantern_area__choice/__narrator___0021.wav",
+    "voice/river_lantern_area__su_date/__narrator___0019.wav": "assets/voice/river_lantern_area__su_date/__narrator___0019.wav",
+    "voice/river_lantern_area__su_date/__narrator___0015.wav": "assets/voice/river_lantern_area__su_date/__narrator___0015.wav",
+    "backgrounds/town_old_railway_station_day.jpg": "assets/backgrounds/town_old_railway_station_day.jpg",
+    "backgrounds/town_old_railway_station.jpg": "assets/backgrounds/town_old_railway_station.jpg",
+    "voice/river_lantern_area__xing_date/__narrator___0016.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0016.wav",
+    "characters/su_yi_nuo/happy.png": "assets/characters/su_yi_nuo/happy.png",
+    "voice/old_clocktower_area__childhood/__narrator___0005.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0005.wav",
+    "voice/river_lantern_area__xing_date/__narrator___0052.wav": "assets/voice/river_lantern_area__xing_date/__narrator___0052.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0012.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0012.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0021.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0021.wav",
+    "cg/ch01_1.jpg": "assets/cg/ch01_1.jpg",
+    "voice/old_clocktower_area__childhood/__narrator___0036.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0036.wav",
+    "voice/old_clocktower_area__encounter/__narrator___0003.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0003.wav",
+    "voice/old_clocktower_area__encounter/__narrator___0006.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0006.wav",
+    "characters/su_yi_nuo/normal.png": "assets/characters/su_yi_nuo/normal.png",
+    "voice/old_clocktower_area__childhood/__narrator___0037.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0037.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0004.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0004.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0015.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0015.wav",
+    "voice/old_clocktower_area__encounter/__narrator___0004.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0004.wav",
+    "voice/old_clocktower_area__childhood/__narrator___0024.wav": "assets/voice/old_clocktower_area__childhood/__narrator___0024.wav",
+    "backgrounds/old_clocktower_area__encounter_day.jpg": "assets/backgrounds/old_clocktower_area__encounter_day.jpg",
+    "backgrounds/old_clocktower_area__encounter.jpg": "assets/backgrounds/old_clocktower_area__encounter.jpg",
+    "voice/old_clocktower_area__encounter/__narrator___0015.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0015.wav",
+    "characters/su_yi_nuo/embarrassed.png": "assets/characters/su_yi_nuo/embarrassed.png",
+    "backgrounds/river_lantern_area__su_date_day.jpg": "assets/backgrounds/river_lantern_area__su_date_day.jpg",
+    "backgrounds/river_lantern_area__su_date.jpg": "assets/backgrounds/river_lantern_area__su_date.jpg",
+    "voice/old_clocktower_area__demolition/__narrator___0006.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0006.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0004.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0004.wav",
+    "voice/old_clocktower_area__encounter/__narrator___0050.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0050.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0003.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0003.wav",
+    "voice/old_clocktower_area__encounter/__narrator___0051.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0051.wav",
+    "characters/su_yi_nuo/surprised.png": "assets/characters/su_yi_nuo/surprised.png",
+    "voice/old_clocktower_area__encounter/__narrator___0032.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0032.wav",
+    "backgrounds/river_lantern_area__choice_day.jpg": "assets/backgrounds/river_lantern_area__choice_day.jpg",
+    "backgrounds/river_lantern_area__choice.jpg": "assets/backgrounds/river_lantern_area__choice.jpg",
+    "cg/ch04_su_2.jpg": "assets/cg/ch04_su_2.jpg",
+    "voice/old_clocktower_area__demolition/__narrator___0025.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0025.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0035.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0035.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0045.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0045.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0050.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0050.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0036.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0036.wav",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0008.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0008.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0004.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0004.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0021.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0021.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0042.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0042.wav",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0030.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0030.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0005.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0005.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0054.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0054.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0021.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0021.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0034.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0034.wav",
+    "cg/ch04_su_1.jpg": "assets/cg/ch04_su_1.jpg",
+    "voice/old_clocktower_area__encounter/__narrator___0059.wav": "assets/voice/old_clocktower_area__encounter/__narrator___0059.wav",
+    "backgrounds/alley_osmanthus_cake_shop__su_date_day.jpg": "assets/backgrounds/alley_osmanthus_cake_shop__su_date_day.jpg",
+    "backgrounds/alley_osmanthus_cake_shop__su_date.jpg": "assets/backgrounds/alley_osmanthus_cake_shop__su_date.jpg",
+    "voice/old_clocktower_area__demolition/__narrator___0051.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0051.wav",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0004.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0004.wav",
+    "characters/su_yi_nuo/thinking.png": "assets/characters/su_yi_nuo/thinking.png",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0005.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0005.wav",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0009.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0009.wav",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0006.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0006.wav",
+    "voice/old_clocktower_area__demolition/__narrator___0009.wav": "assets/voice/old_clocktower_area__demolition/__narrator___0009.wav",
+    "cg/ch04_su_3.jpg": "assets/cg/ch04_su_3.jpg",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0019.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0019.wav",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0040.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0040.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0006.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0006.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0014.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0014.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0031.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0031.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0040.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0040.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0030.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0030.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0005.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0005.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0013.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0013.wav",
+    "voice/alley_osmanthus_cake_shop__daily/__narrator___0042.wav": "assets/voice/alley_osmanthus_cake_shop__daily/__narrator___0042.wav",
+    "characters/su_yi_nuo/serious.png": "assets/characters/su_yi_nuo/serious.png",
+    "voice/old_clocktower_area__findpointer/__narrator___0007.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0007.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0019.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0019.wav",
+    "cg/ch04_xing_3.jpg": "assets/cg/ch04_xing_3.jpg",
+    "characters/xing_li/happy.png": "assets/characters/xing_li/happy.png",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0003.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0003.wav",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0002.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0002.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0013.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0013.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0023.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0023.wav",
+    "voice/old_clocktower_area__findpointer/__narrator___0053.wav": "assets/voice/old_clocktower_area__findpointer/__narrator___0053.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0020.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0020.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0053.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0053.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0003.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0003.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0004.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0004.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0024.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0024.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0040.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0040.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0056.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0056.wav",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0004.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0004.wav",
+    "backgrounds/town_entrance_grocery__xing_date_day.jpg": "assets/backgrounds/town_entrance_grocery__xing_date_day.jpg",
+    "backgrounds/town_entrance_grocery__xing_date.jpg": "assets/backgrounds/town_entrance_grocery__xing_date.jpg",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0003.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0003.wav",
+    "characters/xing_li/sad.png": "assets/characters/xing_li/sad.png",
+    "backgrounds/old_clocktower_area__childhood_day.jpg": "assets/backgrounds/old_clocktower_area__childhood_day.jpg",
+    "backgrounds/old_clocktower_area__childhood.jpg": "assets/backgrounds/old_clocktower_area__childhood.jpg",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0004.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0004.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0029.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0029.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0057.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0057.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0022.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0022.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0032.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0032.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0057.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0057.wav",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0006.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0006.wav",
+    "characters/su_yi_nuo/excited.png": "assets/characters/su_yi_nuo/excited.png",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0025.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0025.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0036.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0036.wav",
+    "backgrounds/old_clocktower_area__findpointer_day.jpg": "assets/backgrounds/old_clocktower_area__findpointer_day.jpg",
+    "backgrounds/old_clocktower_area__findpointer.jpg": "assets/backgrounds/old_clocktower_area__findpointer.jpg",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0033.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0033.wav",
+    "voice/town_entrance_grocery__firstmeet/__narrator___0046.wav": "assets/voice/town_entrance_grocery__firstmeet/__narrator___0046.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0002.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0002.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0005.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0005.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0018.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0018.wav",
+    "voice/town_entrance_grocery__xing_date/__narrator___0025.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0025.wav",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0005.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0005.wav",
+    "characters/su_yi_nuo/crying.png": "assets/characters/su_yi_nuo/crying.png",
+    "backgrounds/old_clocktower_area__demolition_day.jpg": "assets/backgrounds/old_clocktower_area__demolition_day.jpg",
+    "backgrounds/old_clocktower_area__demolition.jpg": "assets/backgrounds/old_clocktower_area__demolition.jpg",
+    "voice/town_entrance_grocery__xing_date/__narrator___0045.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0045.wav",
+    "backgrounds/river_lantern_area__xing_date_day.jpg": "assets/backgrounds/river_lantern_area__xing_date_day.jpg",
+    "backgrounds/river_lantern_area__xing_date.jpg": "assets/backgrounds/river_lantern_area__xing_date.jpg",
+    "characters/xing_li/normal.png": "assets/characters/xing_li/normal.png",
+    "characters/xing_li/surprised.png": "assets/characters/xing_li/surprised.png",
+    "cg/ch04_xing_1.jpg": "assets/cg/ch04_xing_1.jpg",
+    "cg/ch04_xing_2.jpg": "assets/cg/ch04_xing_2.jpg",
+    "voice/town_entrance_grocery__xing_date/__narrator___0006.wav": "assets/voice/town_entrance_grocery__xing_date/__narrator___0006.wav",
+    "backgrounds/town_entrance_grocery__firstmeet_day.jpg": "assets/backgrounds/town_entrance_grocery__firstmeet_day.jpg",
+    "backgrounds/town_entrance_grocery__firstmeet.jpg": "assets/backgrounds/town_entrance_grocery__firstmeet.jpg",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0020.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0020.wav",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0022.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0022.wav",
+    "characters/xing_li/angry.png": "assets/characters/xing_li/angry.png",
+    "cg/ch05_xing_1.jpg": "assets/cg/ch05_xing_1.jpg",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0018.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0018.wav",
+    "backgrounds/old_clocktower_area__seekhelp_day.jpg": "assets/backgrounds/old_clocktower_area__seekhelp_day.jpg",
+    "backgrounds/old_clocktower_area__seekhelp.jpg": "assets/backgrounds/old_clocktower_area__seekhelp.jpg",
+    "characters/xing_li/anxious.png": "assets/characters/xing_li/anxious.png",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0034.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0034.wav",
+    "backgrounds/alley_osmanthus_cake_shop__daily_day.jpg": "assets/backgrounds/alley_osmanthus_cake_shop__daily_day.jpg",
+    "backgrounds/alley_osmanthus_cake_shop__daily.jpg": "assets/backgrounds/alley_osmanthus_cake_shop__daily.jpg",
+    "cg/ch05_xing_2.jpg": "assets/cg/ch05_xing_2.jpg",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0050.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0050.wav",
+    "characters/xing_li/thinking.png": "assets/characters/xing_li/thinking.png",
+    "voice/alley_osmanthus_cake_shop__su_date/__narrator___0051.wav": "assets/voice/alley_osmanthus_cake_shop__su_date/__narrator___0051.wav",
+    "characters/xing_li/gentle.png": "assets/characters/xing_li/gentle.png",
+    "characters/lin_xia/normal.png": "assets/characters/lin_xia/normal.png",
+    "characters/lin_xia/happy.png": "assets/characters/lin_xia/happy.png",
+    "characters/lin_xia/thinking.png": "assets/characters/lin_xia/thinking.png",
+    "characters/xing_li/serious.png": "assets/characters/xing_li/serious.png",
+    "characters/xing_li/curious.png": "assets/characters/xing_li/curious.png",
+    "characters/lin_xia/sad.png": "assets/characters/lin_xia/sad.png",
+    "cg/ch02_3.jpg": "assets/cg/ch02_3.jpg",
+    "characters/lin_xia/serious.png": "assets/characters/lin_xia/serious.png",
+    "cg/ch05_xing_3.jpg": "assets/cg/ch05_xing_3.jpg",
+    "characters/xing_li/confused.png": "assets/characters/xing_li/confused.png",
+    "characters/lin_xia/embarrassed.png": "assets/characters/lin_xia/embarrassed.png",
+    "characters/lin_xia/angry.png": "assets/characters/lin_xia/angry.png",
+    "characters/lin_xia/shocked.png": "assets/characters/lin_xia/shocked.png",
+    "characters/lin_xia/surprised.png": "assets/characters/lin_xia/surprised.png"
+  }
+}
